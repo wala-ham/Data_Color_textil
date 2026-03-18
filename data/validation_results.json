@@ -1,0 +1,482 @@
+[
+  {
+    "name": "safari",
+    "real": {
+      "Corafix Blue MERS 150%": 0.027317282,
+      "Corafix Red ME4B 150%": 0.013908295,
+      "Corafix Yellow GD-3R": 0.02873381
+    },
+    "xgb": {
+      "Corafix Blue MERS 150%": 0.1027,
+      "Corafix Yellow GD-3R": 0.0316,
+      "Corafix Red ME4B 150%": 0.0162
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 0.2217,
+      "Corafix Blue MERS 150%": 0.0018,
+      "Corafix Yellow GD-3R": 1.7953
+    },
+    "xgb_de": 48.83087288612079,
+    "ga_de": 40.918,
+    "real_total": 0.069959387,
+    "xgb_total": 0.1505,
+    "ga_total": 2.0188,
+    "time": 0.34441685676574707
+  },
+  {
+    "name": "melitare",
+    "real": {
+      "Corafix Blue MERS 150%": 0.89445776,
+      "Corafix Red ME4B 150%": 0.1254483,
+      "Corafix Yellow GD-3R": 0.86020094
+    },
+    "xgb": {
+      "Corafix Blue MERS 150%": 0.3884,
+      "Corafix Yellow GD-3R": 0.2461,
+      "Corafix Red ME4B 150%": 0.0495
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 3.0113,
+      "Corafix Blue MERS 150%": 3.0538,
+      "Corafix Yellow GD-3R": 3.7311
+    },
+    "xgb_de": 46.315585326605245,
+    "ga_de": 27.313,
+    "real_total": 1.880107,
+    "xgb_total": 0.684,
+    "ga_total": 9.7962,
+    "time": 0.31615304946899414
+  },
+  {
+    "name": "paglia",
+    "real": {
+      "Corafix Blue MERS 150%": 0.0009916725,
+      "Corafix Red ME4B 150%": 0.0043531987,
+      "Corafix Yellow GD-3R": 0.21031669
+    },
+    "xgb": {
+      "Corafix Yellow GD-3R": 0.0596,
+      "Corafix Red ME4B 150%": 0.0038,
+      "Corafix Blue MERS 150%": 0.0013
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 0.3343,
+      "Corafix Blue MERS 150%": 0.0034,
+      "Corafix Yellow GD-3R": 2.8961
+    },
+    "xgb_de": 52.156958848661844,
+    "ga_de": 36.62,
+    "real_total": 0.2156615612,
+    "xgb_total": 0.0647,
+    "ga_total": 3.2338,
+    "time": 0.3005983829498291
+  },
+  {
+    "name": "tabbaco",
+    "real": {
+      "Corafix Blue MERS 150%": 0.13621543,
+      "Corafix Red ME4B 150%": 0.1670956,
+      "Corafix Yellow GD-3R": 0.5386591
+    },
+    "xgb": {
+      "Corafix Yellow GD-3R": 0.3829,
+      "Corafix Blue MERS 150%": 0.2883,
+      "Corafix Red ME4B 150%": 0.1807
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 1.1315,
+      "Corafix Blue MERS 150%": 3.6867,
+      "Corafix Yellow GD-3R": 0.5259
+    },
+    "xgb_de": 83.78508688003912,
+    "ga_de": 6.741,
+    "real_total": 0.84197013,
+    "xgb_total": 0.8519,
+    "ga_total": 5.3441,
+    "time": 0.3129098415374756
+  },
+  {
+    "name": "734",
+    "real": {
+      "Corafix Blue MERS 150%": 0.6970239,
+      "Corafix Red ME4B 150%": 0.07270009,
+      "Corafix Yellow GD-3R": 0.008231981
+    },
+    "xgb": {
+      "Corafix Blue MERS 150%": 0.2618,
+      "Corafix Red ME4B 150%": 0.058,
+      "Corafix Yellow GD-3R": 0.0045
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 0.5861,
+      "Corafix Blue MERS 150%": 3.1639,
+      "Corafix Yellow GD-3R": 0.5999
+    },
+    "xgb_de": 58.33145555929708,
+    "ga_de": 18.879,
+    "real_total": 0.777955971,
+    "xgb_total": 0.3243,
+    "ga_total": 4.3499,
+    "time": 0.3202087879180908
+  },
+  {
+    "name": "19-0506",
+    "real": {
+      "Corafix Blue MERS 150%": 0.8959817,
+      "Corafix Red ME4B 150%": 0.31734124,
+      "Corafix Yellow GD-3R": 0.6379174
+    },
+    "xgb": {
+      "Corafix Yellow GD-3R": 0.6188,
+      "Corafix Blue MERS 150%": 0.3915,
+      "Corafix Red ME4B 150%": 0.3178
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 4.0,
+      "Corafix Blue MERS 150%": 4.0,
+      "Corafix Yellow GD-3R": 4.0
+    },
+    "xgb_de": 45.85639890665882,
+    "ga_de": 21.088,
+    "real_total": 1.85124034,
+    "xgb_total": 1.3281,
+    "ga_total": 12.0,
+    "time": 0.3042490482330322
+  },
+  {
+    "name": "19-1725",
+    "real": {
+      "Corafix Blue MERS 150%": 0.34542444,
+      "Corafix Red ME4B 150%": 1.5194016,
+      "Corafix Yellow GD-3R": 0.6636261
+    },
+    "xgb": {
+      "Corafix Red ME4B 150%": 0.9644,
+      "Corafix Yellow GD-3R": 0.6821,
+      "Corafix Blue MERS 150%": 0.3906
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 4.0,
+      "Corafix Blue MERS 150%": 4.0,
+      "Corafix Yellow GD-3R": 4.0
+    },
+    "xgb_de": 44.83720448763695,
+    "ga_de": 21.0,
+    "real_total": 2.5284521399999997,
+    "xgb_total": 2.0371,
+    "ga_total": 12.0,
+    "time": 0.3280222415924072
+  },
+  {
+    "name": "BEIGE SOMECO",
+    "real": {
+      "Corafix Blue MERS 150%": 0.04218979,
+      "Corafix Red ME4B 150%": 0.02185277,
+      "Corafix Yellow GD-3R": 0.06993761
+    },
+    "xgb": {
+      "Corafix Yellow GD-3R": 0.0553,
+      "Corafix Blue MERS 150%": 0.0478,
+      "Corafix Red ME4B 150%": 0.019
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 0.0703,
+      "Corafix Blue MERS 150%": 0.0011,
+      "Corafix Yellow GD-3R": 2.6854
+    },
+    "xgb_de": 52.214266581443425,
+    "ga_de": 35.904,
+    "real_total": 0.13398017,
+    "xgb_total": 0.1221,
+    "ga_total": 2.7568,
+    "time": 0.3785974979400635
+  },
+  {
+    "name": "BLEU CLAIR SOMECO",
+    "real": {
+      "Corafix Blue MERS 150%": 0.054038346,
+      "Corafix Red ME4B 150%": 0.005238406,
+      "Corafix Yellow GD-3R": 0.0023173704
+    },
+    "xgb": {
+      "Corafix Blue MERS 150%": 0.0649,
+      "Corafix Red ME4B 150%": 0.0415,
+      "Corafix Yellow GD-3R": 0.0098
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 0.2082,
+      "Corafix Blue MERS 150%": 3.169,
+      "Corafix Yellow GD-3R": 0.0357
+    },
+    "xgb_de": 86.46911236701409,
+    "ga_de": 23.426,
+    "real_total": 0.0615941224,
+    "xgb_total": 0.1162,
+    "ga_total": 3.4129,
+    "time": 0.3038668632507324
+  },
+  {
+    "name": "KAKI SOMECO",
+    "real": {
+      "Corafix Blue MERS 150%": 0.6035848,
+      "Corafix Red ME4B 150%": 0.07431265,
+      "Corafix Yellow GD-3R": 0.68788975
+    },
+    "xgb": {
+      "Corafix Yellow GD-3R": 0.3777,
+      "Corafix Blue MERS 150%": 0.3743,
+      "Corafix Red ME4B 150%": 0.0869
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 0.4434,
+      "Corafix Blue MERS 150%": 3.3011,
+      "Corafix Yellow GD-3R": 0.1654
+    },
+    "xgb_de": 83.6909619897013,
+    "ga_de": 8.638,
+    "real_total": 1.3657872,
+    "xgb_total": 0.8389,
+    "ga_total": 3.91,
+    "time": 0.3338582515716553
+  },
+  {
+    "name": "19-1015",
+    "real": {
+      "Corafix Blue MERS 150%": 0.89287144,
+      "Corafix Red ME4B 150%": 0.615531,
+      "Corafix Yellow GD-3R": 0.8430037
+    },
+    "xgb": {
+      "Corafix Blue MERS 150%": 0.8689,
+      "Corafix Yellow GD-3R": 0.6132,
+      "Corafix Red ME4B 150%": 0.522
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 2.9106,
+      "Corafix Blue MERS 150%": 4.0,
+      "Corafix Yellow GD-3R": 1.5759
+    },
+    "xgb_de": 52.02900652724374,
+    "ga_de": 37.796,
+    "real_total": 2.35140614,
+    "xgb_total": 2.0041,
+    "ga_total": 8.4865,
+    "time": 0.3120906352996826
+  },
+  {
+    "name": "917",
+    "real": {
+      "Corafix Blue MERS 150%": 3.7840202,
+      "Corafix Red ME4B 150%": 1.1242478,
+      "Corafix Yellow GD-3R": 0.56193423
+    },
+    "xgb": {
+      "Corafix Blue MERS 150%": 2.0249,
+      "Corafix Yellow GD-3R": 0.4183,
+      "Corafix Red ME4B 150%": 0.3675
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 0.6983,
+      "Corafix Blue MERS 150%": 3.4552,
+      "Corafix Yellow GD-3R": 0.2628
+    },
+    "xgb_de": 78.06626547170426,
+    "ga_de": 0.955,
+    "real_total": 5.47020223,
+    "xgb_total": 2.8107,
+    "ga_total": 4.4162,
+    "time": 0.30889058113098145
+  },
+  {
+    "name": "7800.",
+    "real": {
+      "Corafix Blue MERS 150%": 2.1365821,
+      "Corafix Red ME4B 150%": 0.9463919,
+      "Corafix Yellow GD-3R": 0.73028576
+    },
+    "xgb": {
+      "Corafix Blue MERS 150%": 0.5753,
+      "Corafix Yellow GD-3R": 0.4025,
+      "Corafix Red ME4B 150%": 0.3454
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 0.7401,
+      "Corafix Blue MERS 150%": 3.4788,
+      "Corafix Yellow GD-3R": 0.2851
+    },
+    "xgb_de": 83.22072949751237,
+    "ga_de": 0.212,
+    "real_total": 3.81325976,
+    "xgb_total": 1.3232,
+    "ga_total": 4.504,
+    "time": 0.3090324401855469
+  },
+  {
+    "name": "ROSE SOMECO",
+    "real": {
+      "Corafix Blue MERS 150%": 0.011705245,
+      "Corafix Red ME4B 150%": 0.022974372,
+      "Corafix Yellow GD-3R": 0.009090744
+    },
+    "xgb": {
+      "Corafix Red ME4B 150%": 0.0444,
+      "Corafix Blue MERS 150%": 0.0292,
+      "Corafix Yellow GD-3R": 0.0205
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 0.6239,
+      "Corafix Blue MERS 150%": 0.001,
+      "Corafix Yellow GD-3R": 2.2374
+    },
+    "xgb_de": 32.10582911032461,
+    "ga_de": 19.944,
+    "real_total": 0.043770361,
+    "xgb_total": 0.0941,
+    "ga_total": 2.8623,
+    "time": 0.31308650970458984
+  },
+  {
+    "name": "BLEU SOMECO.",
+    "real": {
+      "Corafix Blue MERS 150%": 0.3281912,
+      "Corafix Red ME4B 150%": 0.030283922,
+      "Corafix Yellow GD-3R": 0.032426637
+    },
+    "xgb": {
+      "Corafix Blue MERS 150%": 0.0793,
+      "Corafix Red ME4B 150%": 0.07,
+      "Corafix Yellow GD-3R": 0.0592
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 1.3036,
+      "Corafix Blue MERS 150%": 2.0261,
+      "Corafix Yellow GD-3R": 2.1603
+    },
+    "xgb_de": 55.133236532861666,
+    "ga_de": 42.043,
+    "real_total": 0.390901759,
+    "xgb_total": 0.20850000000000002,
+    "ga_total": 5.49,
+    "time": 0.3141059875488281
+  },
+  {
+    "name": "VERT GRIS SOMECO",
+    "real": {
+      "Corafix Blue MERS 150%": 0.16444823,
+      "Corafix Red ME4B 150%": 0.060259636,
+      "Corafix Yellow GD-3R": 0.14521423
+    },
+    "xgb": {
+      "Corafix Yellow GD-3R": 0.1919,
+      "Corafix Blue MERS 150%": 0.1125,
+      "Corafix Red ME4B 150%": 0.0746
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 2.9479,
+      "Corafix Blue MERS 150%": 1.9211,
+      "Corafix Yellow GD-3R": 3.999
+    },
+    "xgb_de": 49.14747372611317,
+    "ga_de": 28.714,
+    "real_total": 0.369922096,
+    "xgb_total": 0.379,
+    "ga_total": 8.8679,
+    "time": 0.3138608932495117
+  },
+  {
+    "name": "bleu  kiltie",
+    "real": {
+      "Corafix Blue MERS 150%": 0.25673535,
+      "Corafix Red ME4B 150%": 0.04711224,
+      "Corafix Yellow GD-3R": 0.036076717
+    },
+    "xgb": {
+      "Corafix Blue MERS 150%": 0.2621,
+      "Corafix Red ME4B 150%": 0.0868,
+      "Corafix Yellow GD-3R": 0.0676
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 1.4841,
+      "Corafix Blue MERS 150%": 0.0037,
+      "Corafix Yellow GD-3R": 4.0
+    },
+    "xgb_de": 53.24323422538728,
+    "ga_de": 32.002,
+    "real_total": 0.339924307,
+    "xgb_total": 0.4165,
+    "ga_total": 5.4879,
+    "time": 0.32527947425842285
+  },
+  {
+    "name": "267 orange",
+    "real": {
+      "Corafix Blue MERS 150%": 0.124164954,
+      "Corafix Red ME4B 150%": 0.6888551,
+      "Corafix Yellow GD-3R": 0.7847743
+    },
+    "xgb": {
+      "Corafix Yellow GD-3R": 0.2545,
+      "Corafix Red ME4B 150%": 0.2183,
+      "Corafix Blue MERS 150%": 0.0868
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 1.6203,
+      "Corafix Blue MERS 150%": 3.6562,
+      "Corafix Yellow GD-3R": 1.2281
+    },
+    "xgb_de": 53.20653517544442,
+    "ga_de": 13.309,
+    "real_total": 1.5977943540000001,
+    "xgb_total": 0.5596,
+    "ga_total": 6.5046,
+    "time": 0.3170657157897949
+  },
+  {
+    "name": "marron kiltie",
+    "real": {
+      "Corafix Blue MERS 150%": 0.29260844,
+      "Corafix Red ME4B 150%": 0.20538442,
+      "Corafix Yellow GD-3R": 0.4746533
+    },
+    "xgb": {
+      "Corafix Yellow GD-3R": 0.1839,
+      "Corafix Blue MERS 150%": 0.1378,
+      "Corafix Red ME4B 150%": 0.1173
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 4.0,
+      "Corafix Blue MERS 150%": 0.7064,
+      "Corafix Yellow GD-3R": 3.9929
+    },
+    "xgb_de": 29.428025776905102,
+    "ga_de": 12.634,
+    "real_total": 0.97264616,
+    "xgb_total": 0.439,
+    "ga_total": 8.6993,
+    "time": 0.316478967666626
+  },
+  {
+    "name": "359",
+    "real": {
+      "Corafix Blue MERS 150%": 0.22,
+      "Corafix Red ME4B 150%": 0.14,
+      "Corafix Yellow GD-3R": 0.25
+    },
+    "xgb": {
+      "Corafix Yellow GD-3R": 0.4069,
+      "Corafix Blue MERS 150%": 0.3085,
+      "Corafix Red ME4B 150%": 0.2217
+    },
+    "ga": {
+      "Corafix Red ME4B 150%": 0.7966,
+      "Corafix Blue MERS 150%": 3.5087,
+      "Corafix Yellow GD-3R": 0.3204
+    },
+    "xgb_de": 83.60218802236902,
+    "ga_de": 1.238,
+    "real_total": 0.61,
+    "xgb_total": 0.9371,
+    "ga_total": 4.6257,
+    "time": 0.315140962600708
+  }
+]

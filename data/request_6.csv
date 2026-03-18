@@ -1,0 +1,426 @@
+﻿"Calibration_AK";"ColorantSet_ID";"Product_ID";"Product_Name";"MinConc";"MaxConc";"R_Value";"G_Value";"B_Value";"StartWavelength";"Length";"Width";"KLength";"SLength";"InterneR";"SpecularR";"ProductType";"SpecificWeight";"Calibration_Strength";"SmoothingDegree";"MethodCalibration";"LineNumber"
+382;"Acid Dyes On Polyamide";"Colocid Black VLO 125%";"Colocid Black VLO 125%";0.0;6.0;13;18;18;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;86
+395;"Acid Dyes On Polyamide";"Colocid Blue 4R 200%.";"Colocid Blue 4R 200%.";0.0;6.0;0;39;96;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;104
+394;"Acid Dyes On Polyamide";"Colocid Blue BAR 200%";"Colocid Blue BAR 200%";0.0;6.0;0;38;85;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;103
+379;"Acid Dyes On Polyamide";"Colocid Blue GLF 200%";"Colocid Blue GLF 200%";0.0;6.0;7;26;69;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;83
+380;"Acid Dyes On Polyamide";"Colocid Blue N 5G";"Colocid Blue N 5G";0.0;6.0;0;60;77;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;84
+378;"Acid Dyes On Polyamide";"Colocid Fast Red A";"Colocid Fast Red A";0.0;6.0;124;0;12;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;82
+406;"Acid Dyes On Polyamide";"Colocid fast Yellow A3";"Colocid fast Yellow A3GL";0.0;5.0;244;173;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;88
+400;"Acid Dyes On Polyamide";"Colocid fast Yellow GP";"Colocid fast Yellow GP 200%";0.0;5.0;255;207;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;73
+373;"Acid Dyes On Polyamide";"Colocid Fluoroscent Ye";"Colocid Fluoroscent Yellow 8G";0.0;4.5;255;250;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;71
+401;"Acid Dyes On Polyamide";"Colocid G. Yellow 4RK";"Colocid G. Yellow 4RK";0.0;6.0;213;91;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;75
+396;"Acid Dyes On Polyamide";"Colocid Green 3B";"Colocid Green 3B";0.0;6.0;0;60;56;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;105
+381;"Acid Dyes On Polyamide";"Colocid Green V 333%";"Colocid Green V 333%";0.0;6.0;0;101;70;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;85
+418;"Acid Dyes On Polyamide";"Colocid Light Fast Yel";"Colocid Light Fast Yellow 2G 168%";0.0;6.0;250;213;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;72
+387;"Acid Dyes On Polyamide";"Colocid Orange NR 216%";"Colocid Orange NR 216%";0.0;3.0;118;27;5;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;94
+390;"Acid Dyes On Polyamide";"Colocid Pink BLRF 200%";"Colocid Pink BLRF 200%";0.0;6.0;137;4;69;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;99
+404;"Acid Dyes On Polyamide";"Colocid Red 2B 200%";"Colocid Red 2B 200%";0.0;4.0;106;9;29;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;80
+388;"Acid Dyes On Polyamide";"Colocid Red A3G";"Colocid Red A3G";0.0;6.0;146;0;10;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;95
+392;"Acid Dyes On Polyamide";"Colocid Red B2B";"Colocid Red B2B";0.0;6.0;111;1;21;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;101
+391;"Acid Dyes On Polyamide";"Colocid Red B2BSA";"Colocid Red B2BSA";0.0;4.0;103;8;21;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;100
+436;"Acid Dyes On Polyamide";"Colocid Red C2F";"Colocid Red C2F";0.0;6.0;126;3;18;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;97
+376;"Acid Dyes On Polyamide";"Colocid Red CS";"Colocid Red CS";0.0;5.0;107;3;21;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;79
+389;"Acid Dyes On Polyamide";"Colocid Red E2B";"Colocid Red E2B";0.0;6.0;110;4;15;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;98
+408;"Acid Dyes On Polyamide";"Colocid Red FRL";"Colocid Red FRL";0.0;3.0;141;3;15;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;96
+375;"Acid Dyes On Polyamide";"Colocid Red MB";"Colocid Red MB";0.0;4.0;146;0;51;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;78
+377;"Acid Dyes On Polyamide";"Colocid Red NBL";"Colocid Red NBL";0.0;6.0;92;4;21;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;81
+403;"Acid Dyes On Polyamide";"Colocid Rhodamine B H/C";"Colocid Rhodamine B H/C";0.0;5.0;192;0;86;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;77
+393;"Acid Dyes On Polyamide";"Colocid Rubine 5B 200%";"Colocid Rubine 5B 200%";0.0;3.0;26;17;21;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;102
+374;"Acid Dyes On Polyamide";"Colocid Yellow 3R 200%";"Colocid Yellow 3R 200%";0.0;3.0;252;136;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;74
+385;"Acid Dyes On Polyamide";"Colocid Yellow 3RL";"Colocid Yellow 3RL";0.0;6.0;210;98;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;92
+384;"Acid Dyes On Polyamide";"Colocid Yellow 4R";"Colocid Yellow 4R";0.0;6.0;185;74;0;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;91
+386;"Acid Dyes On Polyamide";"Colocid Yellow A3R";"Colocid Yellow A3R";0.0;6.0;205;91;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;93
+402;"Acid Dyes On Polyamide";"Colocid Yellow Brown E";"Colocid Yellow Brown E3R 125%";0.0;6.0;148;70;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;76
+372;"Acid Dyes On Polyamide";"Colocid Yellow CGN";"Colocid Yellow CGN";0.0;6.0;254;255;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;70
+405;"Acid Dyes On Polyamide";"Colocid Yellow FG 200%";"Colocid Yellow FG 200%";0.0;6.0;255;202;0;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;87
+407;"Acid Dyes On Polyamide";"Colocid Yellow FLW";"Colocid Yellow FLW";0.0;6.0;207;86;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;90
+383;"Acid Dyes On Polyamide";"Colocid Yellow RLN";"Colocid Yellow RLN";0.0;4.0;250;161;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;89
+367;"Acid Dyes On Polyamide";"Cololan Black LD 162%";"Cololan Black LD 162%";0.0;6.0;14;19;18;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;68
+368;"Acid Dyes On Polyamide";"Cololan Black M-RL 165%";"Cololan Black M-RL 165%";0.0;6.0;14;19;18;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;69
+354;"Acid Dyes On Polyamide";"Cololan Black MBN";"Cololan Black MBN";0.0;6.0;14;19;18;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;37
+371;"Acid Dyes On Polyamide";"Cololan Black S-BGL 20";"Cololan Black S-BGL 200%";0.0;6.0;16;20;19;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;55
+345;"Acid Dyes On Polyamide";"Cololan Black SP";"Cololan Black SP";0.0;6.0;16;20;19;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;26
+356;"Acid Dyes On Polyamide";"Cololan Blue 3GL 200%";"Cololan Blue 3GL 200%";0.0;6.0;15;22;26;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;47
+340;"Acid Dyes On Polyamide";"Cololan Blue SP";"Cololan Blue SP";0.0;6.6;13;18;19;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;21
+362;"Acid Dyes On Polyamide";"Cololan Bordeaux 2S-B";"Cololan Bordeaux 2S-B";0.0;6.0;69;12;26;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;63
+351;"Acid Dyes On Polyamide";"Cololan Bordeaux EL 20";"Cololan Bordeaux EL 200%";0.0;6.0;44;16;20;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;34
+352;"Acid Dyes On Polyamide";"Cololan Bordeaux K-RL ";"Cololan Bordeaux K-RL 220%";0.0;4.5;41;16;19;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;35
+369;"Acid Dyes On Polyamide";"Cololan Bordeaux S-B";"Cololan Bordeaux S-B";0.0;6.0;52;15;18;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;46
+338;"Acid Dyes On Polyamide";"Cololan Bordeaux SP";"Cololan Bordeaux SP";0.0;6.0;52;15;18;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;19
+365;"Acid Dyes On Polyamide";"Cololan Brown 2S-2RL";"Cololan Brown 2S-2RL";0.0;6.0;28;21;20;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;66
+364;"Acid Dyes On Polyamide";"Cololan Brown 2S-BL";"Cololan Brown 2S-BL";0.0;6.0;19;20;19;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;65
+370;"Acid Dyes On Polyamide";"Cololan Brown S-GL";"Cololan Brown S-GL";0.0;6.0;20;19;17;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;53
+431;"Acid Dyes On Polyamide";"Cololan Brown S-GR 150%";"Cololan Brown S-GR 150%";0.0;6.0;16;19;16;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;54
+429;"Acid Dyes On Polyamide";"Cololan Brown S2R";"Cololan Brown S2R";0.0;6.0;25;21;18;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;51
+339;"Acid Dyes On Polyamide";"Cololan Brown SP";"Cololan Brown SP";0.0;6.0;20;19;17;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;20
+353;"Acid Dyes On Polyamide";"Cololan Grey K-BL";"Cololan Grey K-BL";0.0;6.0;13;19;20;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;36
+343;"Acid Dyes On Polyamide";"Cololan Grey SP";"Cololan Grey SP";0.0;6.6;13;19;18;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;24
+363;"Acid Dyes On Polyamide";"Cololan Navy 2S-RL";"Cololan Navy 2S-RL";0.0;6.0;14;20;25;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;64
+427;"Acid Dyes On Polyamide";"Cololan Navy Blue S-B ";"Cololan Navy Blue S-B 150%";0.0;6.0;13;18;20;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;49
+426;"Acid Dyes On Polyamide";"Cololan Navy Blue S-G ";"Cololan Navy Blue S-G 150%";0.0;6.0;14;20;21;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;48
+341;"Acid Dyes On Polyamide";"Cololan Navy SP";"Cololan Navy SP";0.0;8.0;13;18;20;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;22
+366;"Acid Dyes On Polyamide";"Cololan Olive Green 2S";"Cololan Olive Green 2S-BGL";0.0;6.0;14;23;19;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;67
+428;"Acid Dyes On Polyamide";"Cololan Olive S-G";"Cololan Olive S-G";0.0;6.0;18;20;17;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;50
+435;"Acid Dyes On Polyamide";"Cololan Orange 2S-RL";"Cololan Orange 2S-RL";0.0;6.0;140;41;3;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;60
+350;"Acid Dyes On Polyamide";"Cololan Orange K-RLS";"Cololan Orange K-RLS";0.0;6.0;115;28;8;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;32
+432;"Acid Dyes On Polyamide";"Cololan Orange RL 200%";"Cololan Orange RL 200%";0.0;6.6;103;26;9;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;33
+422;"Acid Dyes On Polyamide";"Cololan Orange S-2R";"Cololan Orange S-2R";0.0;6.0;118;28;3;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;42
+421;"Acid Dyes On Polyamide";"Cololan Orange S-R";"Cololan Orange S-R";0.0;6.0;125;33;3;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;41
+335;"Acid Dyes On Polyamide";"Cololan Orange SP";"Cololan Orange SP";0.0;7.2;131;26;2;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;16
+361;"Acid Dyes On Polyamide";"Cololan Red 2S-BR";"Cololan Red 2S-BR";0.0;6.0;101;20;16;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;62
+430;"Acid Dyes On Polyamide";"Cololan Red Brown S-R";"Cololan Red Brown S-R";0.0;6.0;25;19;17;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;52
+337;"Acid Dyes On Polyamide";"Cololan Red Brown SP";"Cololan Red Brown SP";0.0;6.0;26;18;16;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;18
+425;"Acid Dyes On Polyamide";"Cololan Red S-G";"Cololan Red S-G";0.0;6.0;71;14;15;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;45
+424;"Acid Dyes On Polyamide";"Cololan Red S-GN";"Cololan Red S-GN";0.0;6.0;88;15;15;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;44
+423;"Acid Dyes On Polyamide";"Cololan Red S-RL";"Cololan Red S-RL";0.0;6.0;89;12;15;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;43
+336;"Acid Dyes On Polyamide";"Cololan Red SP";"Cololan Red SP";0.0;7.2;95;12;13;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;17
+360;"Acid Dyes On Polyamide";"Cololan Scarlet 2S-L";"Cololan Scarlet 2S-L";0.0;6.0;135;29;12;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;61
+344;"Acid Dyes On Polyamide";"Cololan Silver SP";"Cololan Silver SP";0.0;6.5;13;18;16;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;25
+342;"Acid Dyes On Polyamide";"Cololan Ultra Navy SP";"Cololan Ultra Navy SP";0.0;6.0;14;19;20;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;23
+349;"Acid Dyes On Polyamide";"Cololan Yellow 2RNL";"Cololan Yellow 2RNL";0.0;6.0;143;65;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;31
+357;"Acid Dyes On Polyamide";"Cololan Yellow 2S-3RL";"Cololan Yellow 2S-3RL";0.0;2.16;181;107;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;56
+434;"Acid Dyes On Polyamide";"Cololan Yellow 2S-5RL";"Cololan Yellow 2S-5RL";0.0;6.0;149;76;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;59
+359;"Acid Dyes On Polyamide";"Cololan Yellow 2S-GLN";"Cololan Yellow 2S-GLN";0.0;6.0;172;110;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;58
+358;"Acid Dyes On Polyamide";"Cololan Yellow Brown M";"Cololan Yellow Brown M3R";0.0;6.0;156;81;0;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;57
+346;"Acid Dyes On Polyamide";"Cololan Yellow K-2GL 1";"Cololan Yellow K-2GL 100%";0.0;6.0;170;102;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;27
+347;"Acid Dyes On Polyamide";"Cololan Yellow K-GRL 2";"Cololan Yellow K-GRL 200%";0.0;5.0;136;71;0;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;28
+348;"Acid Dyes On Polyamide";"Cololan Yellow K-W 250%";"Cololan Yellow K-W 250%";0.0;6.0;121;58;0;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;29
+433;"Acid Dyes On Polyamide";"Cololan Yellow K3R";"Cololan Yellow K3R";0.0;6.0;124;52;1;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;30
+420;"Acid Dyes On Polyamide";"Cololan Yellow S-2G";"Cololan Yellow S-2G";0.0;6.0;136;70;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;40
+355;"Acid Dyes On Polyamide";"Cololan Yellow S-2GL";"Cololan Yellow S-2GL";0.0;6.0;149;83;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;39
+419;"Acid Dyes On Polyamide";"Cololan Yellow SG";"Cololan Yellow SG";0.0;6.0;177;106;0;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;38
+334;"Acid Dyes On Polyamide";"Cololan Yellow SP";"Cololan Yellow SP";0.0;6.5;175;106;0;360;35;10;14;0;0.0;0.0;1;0.0;100.0;0;0;15
+397;"Acid Dyes On Polyamide";"Colomill Brilliant Red";"Colomill Brilliant Red M 10B 142%";0.0;6.0;85;4;47;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;114
+399;"Acid Dyes On Polyamide";"Colomill Cyanine M G";"Colomill Cyanine M G";0.0;6.0;0;31;85;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;116
+417;"Acid Dyes On Polyamide";"Colomill fast Navy Blu";"Colomill fast Navy Blue M 5R 235%";0.0;6.0;13;18;21;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;117
+412;"Acid Dyes On Polyamide";"Colomill Orange M GSN";"Colomill Orange M GSN";0.0;6.0;230;98;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;109
+398;"Acid Dyes On Polyamide";"Colomill Red Brown MV";"Colomill Red Brown MV";0.0;4.0;38;16;21;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;115
+415;"Acid Dyes On Polyamide";"Colomill Red M 2BN";"Colomill Red M 2BN";0.0;6.0;143;7;48;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;112
+416;"Acid Dyes On Polyamide";"Colomill Red M 3BN 140%";"Colomill Red M 3BN 140%";0.0;6.0;121;0;55;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;113
+414;"Acid Dyes On Polyamide";"Colomill Red M F2R";"Colomill Red M F2R";0.0;6.0;127;0;10;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;111
+413;"Acid Dyes On Polyamide";"Colomill Red MR";"Colomill Red MR";0.0;4.0;149;0;12;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;110
+411;"Acid Dyes On Polyamide";"Colomill Yellow M 250%";"Colomill Yellow M 250%";0.0;5.0;255;171;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;108
+410;"Acid Dyes On Polyamide";"Colomill Yellow M 5GN ";"Colomill Yellow M 5GN 200%";0.0;6.0;255;198;0;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;107
+409;"Acid Dyes On Polyamide";"Colomill Yellow M4G";"Colomill Yellow M4G";0.0;6.0;255;199;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;106
+437;"Acid Dyes On Polyamide";"Corafast T.Blue GLL";"Corafast T.Blue GLL";0.0;6.0;0;118;146;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;118
+320;"Acid Dyes On Polyamide";"H2O";"H2O";0.0;1.0;210;210;255;360;35;10;2;0;0.0;0.0;3;1.0;1.0;0;0;1
+333;"Acid Dyes On Polyamide";"Levaset Black B";"Levaset Black B";0.0;6.0;14;19;18;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;14
+326;"Acid Dyes On Polyamide";"Levaset Blue 2R";"Levaset Blue 2R";0.0;6.0;10;34;107;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;7
+327;"Acid Dyes On Polyamide";"Levaset Blue 5G";"Levaset Blue 5G";0.0;6.6;0;51;68;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;8
+324;"Acid Dyes On Polyamide";"LEVASET BORDEAUX B";"LEVASET BORDEAUX B";0.0;4.0;70;14;25;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;5
+331;"Acid Dyes On Polyamide";"LEVASET BROWN B";"LEVASET BROWN B";0.0;6.0;20;20;18;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;12
+330;"Acid Dyes On Polyamide";"Levaset Brown G";"Levaset Brown G";0.0;6.0;37;22;17;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;11
+328;"Acid Dyes On Polyamide";"Levaset Green B";"Levaset Green B";0.0;6.0;0;63;56;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;9
+332;"Acid Dyes On Polyamide";"LEVASET GREY G";"LEVASET GREY G";0.0;6.0;14;19;20;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;13
+329;"Acid Dyes On Polyamide";"LEVASET NAVY R";"LEVASET NAVY R";0.0;6.6;14;21;29;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;10
+322;"Acid Dyes On Polyamide";"LEVASET ORANGE RN";"LEVASET ORANGE RN";0.0;6.0;141;38;1;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;3
+323;"Acid Dyes On Polyamide";"LEVASET RED G";"LEVASET RED G";0.0;6.0;82;12;14;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;4
+325;"Acid Dyes On Polyamide";"Levaset Violet B";"Levaset Violet B";0.0;6.0;41;21;94;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;6
+321;"Acid Dyes On Polyamide";"LEVASET YELLOW 2R";"LEVASET YELLOW 2R";0.0;6.0;168;100;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;2
+319;"Acid Dyes On Polyamide";"LEVASET YELLOW 4GN";"LEVASET YELLOW 4GN";0.0;6.0;255;199;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;0
+573;"Corafix Reactif 60";"Corafix Black GD-NNX";"Corafix Black GD-NNX";0.0;8.0;20;24;21;400;31;10;11;0;0.0;0.0;1;0.0;100.0;0;32;9
+553;"Corafix Reactif 60";"CORAFIX BLUE FG";"CORAFIX BLUE FG";0.0;4.0;0;73;129;400;31;10;7;0;0.0;0.0;1;0.0;100.0;0;32;2
+550;"Corafix Reactif 60";"Corafix Blue MERS 150%";"Corafix Blue MERS 150%";0.0;4.0;19;51;93;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;32;0
+570;"Corafix Reactif 60";"Corafix G. Yellow MER ";"Corafix G. Yellow MER 150%";0.0;4.0;247;136;0;400;31;10;9;0;0.0;0.0;1;0.0;100.0;0;32;6
+556;"Corafix Reactif 60";"CORAFIX JET BLACK GDG 11";"CORAFIX JET BLACK GDG 110%";0.0;8.0;20;27;24;400;31;10;11;0;0.0;0.0;1;0.0;100.0;0;32;5
+571;"Corafix Reactif 60";"CORAFIX NAVY GD-B";"Corafix Navy GDB";0.0;4.0;16;31;43;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;32;7
+572;"Corafix Reactif 60";"Corafix Red ME3B";"Corafix Red ME3B";0.0;4.0;158;3;45;400;31;10;6;0;0.0;0.0;1;0.0;100.0;0;32;8
+554;"Corafix Reactif 60";"Corafix Red ME4B 150%";"Corafix Red ME4B 150%";0.0;4.0;146;26;77;400;31;10;9;0;0.0;0.0;1;0.0;100.0;0;32;3
+574;"Corafix Reactif 60";"Corafix Rubine GD-N";"Corafix Rubine GD-N";0.0;4.0;169;18;61;400;31;10;9;0;0.0;0.0;1;0.0;100.0;0;0;10
+555;"Corafix Reactif 60";"Corafix Yellow GD-3R";"Corafix Yellow GD-3R";0.0;4.0;224;129;0;400;31;10;9;0;0.0;0.0;1;0.0;100.0;0;32;4
+551;"Corafix Reactif 60";"H2O";"H2O";0.0;100.0;210;210;255;400;31;10;2;0;0.0;0.0;3;1.0;100.0;0;32;1
+557;"Direct";"H2O";"H2O";0.0;100.0;210;210;255;400;31;10;2;0;0.0;0.0;3;1.0;100.0;0;32;1
+558;"Direct";"kemantina Bleu LGL300% /";"kemantina Bleu LGL300% / BRR";0.0;3.0;22;36;62;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;32;0
+559;"Direct";"kemantina Brun L-AGL/GGL";"kemantina Brun L-AGL/GGL";0.0;3.0;84;46;25;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;32;2
+563;"Direct";"kemantina Gris LGBN/ CGL";"kemantina Gris LGBN/ CGLL";0.0;3.0;23;37;48;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;32;6
+560;"Direct";"kemantina Jaune L-SR/GR";"kemantina Jaune L-SR/GR";0.0;3.0;248;163;0;400;31;10;9;0;0.0;0.0;1;0.0;100.0;0;32;3
+566;"Direct";"kemantina Noir L-CFAC/ V";"kemantina Noir L-CFAC/ VSF";0.0;6.0;20;24;21;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;32;9
+565;"Direct";"kemantina Noir L-OBS/OBV";"kemantina Noir L-OBS/OBV";0.0;6.0;19;24;26;400;31;10;10;0;0.0;0.0;1;0.0;100.0;0;32;8
+564;"Direct";"kemantina orange L-GL/GG";"kemantina orange L-GL/GGL";0.0;3.0;207;97;0;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;32;7
+562;"Direct";"kemantina Rouge L-BWS/BW";"kemantina Rouge L-BWS/BWS";0.0;3.0;103;32;46;400;31;10;7;0;0.0;0.0;1;0.0;100.0;0;32;5
+561;"Direct";"kemantine Jaune S-2G";"kemantine Jaune S-2G";0.0;3.0;255;199;0;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;32;4
+575;"Direct Bezema";"H2O";"H2O";0.0;100.0;210;210;255;400;31;10;2;0;0.0;0.0;3;1.0;100.0;0;0;0
+588;"Direct Bezema";"siruis Red F-3B";"SIRUS ROUGE F-3B";0.0;4.0;147;14;35;400;31;10;7;0;0.0;0.0;1;1.0;100.0;0;0;12
+577;"Direct Bezema";"TUBANTIN BLEU 3G";"TUBANTIN BLEU 3G";0.0;4.0;0;63;117;400;31;10;9;0;0.0;0.0;1;1.0;100.0;0;0;1
+578;"Direct Bezema";"tubantin Bleu BRR";"TUBANTIN BLEU BRR";0.0;4.0;24;27;43;400;31;10;7;0;0.0;0.0;1;0.0;100.0;0;0;2
+587;"Direct Bezema";"TUBANTIN Blue 2RL 200%";"TUBANTIN Blue 2RL 200%";0.0;4.0;24;39;77;400;31;10;6;0;0.0;0.0;1;1.0;100.0;0;0;11
+579;"Direct Bezema";"Tubantin Brun BL";"TUBANTIN BRUN BL";0.0;4.0;53;34;25;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;0;3
+580;"Direct Bezema";"tubantin Brun GGL";"TUBANTIN BRUN CGLL";0.0;4.0;71;39;21;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;0;4
+581;"Direct Bezema";"tubantin Gris CGLL";"TUBANTIN GRIS CGLL";0.0;4.0;26;39;50;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;0;5
+582;"Direct Bezema";"TUBANTIN JAUNE 2G";"TUBANTIN JAUNE 2G";0.0;4.0;255;183;0;400;31;10;9;0;0.0;0.0;1;0.0;100.0;0;0;6
+583;"Direct Bezema";"Tubantin jaune GR";"TUBANTIN JAUNE GR";0.0;4.0;254;155;0;400;31;10;8;0;0.0;0.0;1;0.0;100.0;0;0;7
+584;"Direct Bezema";"tubantin orange GGL";"TUBANTIN ORANGE GGL";0.0;4.0;181;72;0;400;31;10;9;0;0.0;0.0;1;0.0;100.0;0;0;8
+585;"Direct Bezema";"Tubantin RED BWS";"TUBANTIN RED BWS";0.0;4.0;99;30;41;400;31;10;9;0;0.0;0.0;1;0.0;100.0;0;0;9
+586;"Direct Bezema";"TUBANTIN TURQUOISE GL200";"TUBANTIN TURQUOISE GL200";0.0;4.0;0;135;169;400;31;10;6;0;0.0;0.0;1;0.0;100.0;0;0;10
+567;"Direct Cationisée";"H2O";"H2O";0.0;100.0;210;210;255;400;31;10;2;0;0.0;0.0;3;1.0;100.0;0;0;1
+569;"Direct Cationisée";"LEVASET BORDEAUX B";"LEVASET BORDEAUX B";0.0;2.0;126;59;88;400;31;10;7;0;0.0;0.0;1;0.0;100.0;0;0;2
+568;"Direct Cationisée";"LEVASET GREY G";"LEVASET GREY G";0.0;3.0;52;69;80;400;31;10;6;0;0.0;0.0;1;0.0;100.0;0;0;0
+438;"Disperse Dyes";"Coalene Lumi. Pink RBSF";"Coralene Lumi. Pink RBSF";0.0;3.0;255;70;126;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;58
+534;"Disperse Dyes";"Cora.Red BEL.";"Cora.Red BEL.";0.0;4.0;170;31;79;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;100
+439;"Disperse Dyes";"CORALENE BLACK 2RC";"Coralene Black 2RC";0.0;8.0;36;39;38;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;81
+503;"Disperse Dyes";"Coralene Black FBTN";"Coralene Black FBTN";0.0;6.6;17;22;22;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;20
+440;"Disperse Dyes";"Coralene Black HP-G";"Coralene Black HP-G";0.0;12.5;19;24;24;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;17
+520;"Disperse Dyes";"Coralene Black HP-R";"Coralene Black HP-R";0.0;7.0;20;24;23;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;18
+521;"Disperse Dyes";"Coralene Black HP-TN";"Coralene Black HP-TN";0.0;7.0;19;25;25;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;19
+441;"Disperse Dyes";"Coralene Black MD";"Coralene Black MD";0.0;3.9;17;22;22;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;51
+442;"Disperse Dyes";"Coralene Black RLS";"Coralene Black RLS";0.0;6.75;16;21;21;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;70
+443;"Disperse Dyes";"Coralene Black SR 200%";"Coralene Black SR 200%";0.0;6.0;19;24;24;360;35;10;7;0;0.0;0.0;1;0.0;100.0;0;0;71
+444;"Disperse Dyes";"Coralene Black XF";"Coralene Black XF";0.0;6.75;20;25;25;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;34
+509;"Disperse Dyes";"Coralene Black XF-CT";"Coralene Black XF-CT";0.0;7.0;17;22;21;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;37
+507;"Disperse Dyes";"Coralene Black XF-D";"Coralene Black XF-D";0.0;5.0;20;27;29;360;35;10;6;0;0.0;0.0;1;0.0;100.0;0;0;35
+508;"Disperse Dyes";"Coralene Black XF-DS";"Coralene Black XF-DS";0.0;6.0;23;29;29;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;36
+510;"Disperse Dyes";"Coralene Black XF-NS";"Coralene Black XF-NS";0.0;7.0;18;24;24;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;38
+549;"Disperse Dyes";"Coralene Blue 2RX";"Coralene Blue 2RX";0.0;6.0;28;51;103;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;111
+546;"Disperse Dyes";"Coralene Blue AT-BG";"Coralene Blue AT-BG";0.0;10.8;0;84;137;360;35;10;14;0;0.0;0.0;1;0.0;100.0;0;0;108
+545;"Disperse Dyes";"Coralene Blue AT-GL";"Coralene Blue AT-GL";0.0;8.0;12;32;73;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;110
+547;"Disperse Dyes";"Coralene Blue AT-GS";"Coralene Blue AT-GS";0.0;8.4;0;52;89;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;109
+528;"Disperse Dyes";"Coralene Blue ATGS";"Coralene Blue ATGS";0.0;4.5;1;59;99;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;91
+512;"Disperse Dyes";"Coralene Blue HP-GB";"Coralene Blue HP-GB";0.0;6.0;31;96;115;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;10
+514;"Disperse Dyes";"Coralene Blue HP-GR";"Coralene Blue HP-GR";0.0;6.0;0;69;97;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;11
+519;"Disperse Dyes";"Coralene Blue HP-GS";"Coralene Blue HP-GS";0.0;6.0;12;41;73;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;12
+445;"Disperse Dyes";"Coralene Blue MD";"Coralene Blue MD";0.0;1.65;11;39;105;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;48
+446;"Disperse Dyes";"CORALENE BLUE SE2R";"Coralene Blue SE2R";0.0;2.0;29;58;119;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;79
+447;"Disperse Dyes";"Coralene Blue XF";"Coralene Blue XF";0.0;4.0;20;52;107;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;27
+535;"Disperse Dyes";"Coralene Br.Red RGL";"Coralene Br.Red RGL";0.0;3.0;163;37;49;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;97
+448;"Disperse Dyes";"Coralene Brill. Blue B";"Coralene Brill. Blue BG 200%";0.0;4.0;0;99;150;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;78
+449;"Disperse Dyes";"Coralene Brill. Blue C";"Coralene Brill. Blue CB Conc.";0.0;4.0;0;147;202;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;65
+450;"Disperse Dyes";"Coralene Brill. Blue G";"Coralene Brill. Blue GR-XF";0.0;3.0;0;126;190;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;26
+451;"Disperse Dyes";"Coralene Brill. Blue S";"Coralene Brill. Blue SR 200%";0.0;4.5;0;63;151;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;66
+452;"Disperse Dyes";"Coralene Brill. Blue-0";"Coralene Brill. Blue GSL 400%";0.0;3.0;26;54;97;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;67
+453;"Disperse Dyes";"Coralene Brill. Red XF";"Coralene Brill. Red XF-BN";0.0;6.0;169;31;48;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;24
+454;"Disperse Dyes";"Coralene Brill.Yello-0";"Coralene Brill.Yellow SG H/C";0.0;2.0;254;231;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;59
+527;"Disperse Dyes";"Coralene Brilliant Blu";"Coralene Brilliant Blue BG 220%";0.0;5.0;0;92;143;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;77
+455;"Disperse Dyes";"Coralene Brilliant Red";"Coralene Brilliant Red HP-3BS";0.0;4.0;146;18;42;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;6
+456;"Disperse Dyes";"Coralene Brown 3RSFL 1";"Coralene Brown 3RSFL 150%";0.0;3.9;107;25;14;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;62
+457;"Disperse Dyes";"Coralene Cherry MD";"Coralene Cherry MD";0.0;2.1;155;15;33;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;42
+458;"Disperse Dyes";"Coralene Dark Blue 3RT";"Coralene Dark Blue 3RT";0.0;4.0;16;26;71;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;80
+459;"Disperse Dyes";"Coralene Dark Blue XF";"Coralene Dark Blue XF";0.0;4.0;26;44;84;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;28
+460;"Disperse Dyes";"Coralene Deep Red HP-BL";"Coralene Deep Red HP-BL";0.0;5.0;110;14;29;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;7
+461;"Disperse Dyes";"Coralene Golden Yellow";"Coralene Golden Yellow HP-3R";0.0;5.0;255;134;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;2
+462;"Disperse Dyes";"Coralene Green MD";"Coralene Green MD";0.0;3.9;0;64;72;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;49
+463;"Disperse Dyes";"Coralene green Xf";"Coralene Green XF";0.0;6.0;0;61;67;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;29
+523;"Disperse Dyes";"Coralene Lu.Oran.FCR";"Coralene Lu.Oran.FCR";0.0;3.0;255;82;0;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;54
+464;"Disperse Dyes";"Coralene Lumi. Pink 5B";"Coralene Lumi. Pink 5B";0.0;1.5;248;105;155;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;57
+465;"Disperse Dyes";"Coralene Lumi. Red G";"Coralene Lumi. Red G";0.0;2.0;255;68;72;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;55
+466;"Disperse Dyes";"Coralene Lumi. Red J";"Coralene Lumi. Red J";0.0;1.0;255;64;92;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;56
+467;"Disperse Dyes";"Coralene Lumi. Yello-0";"Coralene Lumi. Yellow 8GF";0.0;3.0;228;255;0;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;53
+468;"Disperse Dyes";"Coralene Lumi. Yellow ";"Coralene Lumi. Yellow 10GN";0.0;2.0;234;255;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;52
+538;"Disperse Dyes";"Coralene Navy Blue S2GC";"Coralene Navy Blue S2GC";0.0;3.6;12;26;47;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;69
+524;"Disperse Dyes";"Coralene Navy EXSF 300%";"Coralene Navy EXSF 300%";0.0;4.0;24;32;44;360;35;10;7;0;0.0;0.0;1;0.0;100.0;0;0;88
+501;"Disperse Dyes";"Coralene Navy HP-B";"Coralene Navy HP-B";0.0;7.0;19;26;37;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;14
+469;"Disperse Dyes";"Coralene Navy HP-R";"Coralene Navy HP-R";0.0;10.0;17;24;40;360;35;10;7;0;0.0;0.0;1;0.0;100.0;0;0;15
+502;"Disperse Dyes";"Coralene Navy HP-TN";"Coralene Navy HP-TN";0.0;7.0;16;24;39;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;16
+470;"Disperse Dyes";"Coralene Navy MD";"Coralene Navy MD";0.0;3.3;15;23;37;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;50
+471;"Disperse Dyes";"Coralene Navy S2G";"Coralene Navy S2G";0.0;3.6;12;26;47;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;68
+472;"Disperse Dyes";"Coralene navy XF";"Coralene Navy XF";0.0;4.0;18;36;59;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;30
+506;"Disperse Dyes";"Coralene Navy XF-CT";"Coralene Navy XF-CT";0.0;7.0;17;23;34;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;33
+504;"Disperse Dyes";"Coralene Navy XF-D";"Coralene Navy XF-D";0.0;5.0;19;28;41;360;35;10;6;0;0.0;0.0;1;0.0;100.0;0;0;31
+505;"Disperse Dyes";"Coralene Navy XF-DS";"Coralene Navy XF-DS";0.0;6.0;19;30;43;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;32
+473;"Disperse Dyes";"Coralene Orange 3R C-0";"Coralene Orange 3R Conc.";0.0;4.5;184;58;0;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;60
+474;"Disperse Dyes";"CORALENE ORANGE RL 200%";"Coralene Orange RL 200%";0.0;4.0;180;49;22;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;83
+532;"Disperse Dyes";"Coralene Orange SG H/C";"Coralene Orange SG H/C";0.0;3.0;219;92;8;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;95
+543;"Disperse Dyes";"Coralene Pink AT-GL";"Coralene Pink AT-GL";0.0;8.0;177;24;61;360;35;10;14;0;0.0;0.0;1;0.0;100.0;0;0;105
+544;"Disperse Dyes";"Coralene Pink AT-RL";"Coralene Pink AT-RL";0.0;8.8;140;17;41;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;106
+475;"Disperse Dyes";"CORALENE RED BF H/C";"Coralene Red BF H/C";0.0;4.0;164;28;65;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;85
+476;"Disperse Dyes";"CORALENE RED BS";"Coralene Red BS";0.0;3.0;163;27;43;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;73
+477;"Disperse Dyes";"CORALENE RED F3BS";"Coralene Red F3BS";0.0;3.0;149;16;52;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;74
+522;"Disperse Dyes";"Coralene Red HP-BFS";"Coralene Red HP-BFS";0.0;4.5;157;17;35;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;5
+478;"Disperse Dyes";"Coralene Red MD";"Coralene Red MD";0.0;1.98;137;0;38;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;43
+526;"Disperse Dyes";"Coralene Red Violet FB";"Coralene Red Violet FBL 200%";0.0;3.0;107;21;108;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;90
+515;"Disperse Dyes";"Coralene Royal Blue HP";"Coralene Royal Blue HP-EL";0.0;6.0;8;36;99;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;13
+479;"Disperse Dyes";"Coralene Royal Blue MD";"Coralene Royal Blue MD";0.0;1.8;10;38;100;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;47
+536;"Disperse Dyes";"Coralene Rubine 3B 200%";"Coralene Rubine 3B 200%";0.0;2.85;78;11;39;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;98
+480;"Disperse Dyes";"CORALENE RUBINE GFL 20";"Coralene Rubine GFL 200%";0.0;3.0;105;31;42;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;75
+513;"Disperse Dyes";"Coralene Rubine HP-3B";"Coralene Rubine HP-3B";0.0;6.0;72;20;56;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;8
+481;"Disperse Dyes";"Coralene Rubine MD";"Coralene Rubine MD";0.0;4.0;77;17;28;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;44
+482;"Disperse Dyes";"Coralene Rubine S-2G 1";"Coralene Rubine S-2G 150%";0.0;2.25;118;6;31;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;63
+483;"Disperse Dyes";"Coralene Rubine XF-2G";"Coralene Rubine XF-2G";0.0;4.0;102;27;45;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;25
+484;"Disperse Dyes";"Coralene Scarlet 3R 15";"Coralene Scarlet 3R 150%";0.0;3.0;150;31;25;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;84
+525;"Disperse Dyes";"Coralene Scarlet GS.";"Coralene Scarlet GS.";0.0;3.0;187;48;42;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;89
+511;"Disperse Dyes";"Coralene Scarlet HP-R";"Coralene Scarlet HP-R";0.0;6.0;168;24;24;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;4
+485;"Disperse Dyes";"Coralene Scarlet MD";"Coralene Scarlet MD";0.0;2.49;177;28;22;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;41
+537;"Disperse Dyes";"Coralene Scarlet RR.";"Coralene Scarlet RR.";0.0;3.0;160;33;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;99
+486;"Disperse Dyes";"Coralene scarlet XF";"Coralene Scarlet XF";0.0;4.0;171;35;37;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;23
+487;"Disperse Dyes";"Coralene Turq. Blue MD";"Coralene Turq. Blue MD";0.0;2.08;0;138;191;360;35;10;4;0;0.0;0.0;1;0.0;100.0;0;0;46
+488;"Disperse Dyes";"CORALENE VIOLET 3R CON";"Coralene Violet 3R Conc.";0.0;4.0;49;36;62;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;76
+548;"Disperse Dyes";"Coralene Violet AT-BL";"Coralene Violet AT-BL";0.0;8.0;34;22;83;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;107
+516;"Disperse Dyes";"Coralene Violet HP-2RS";"Coralene Violet HP-2RS";0.0;6.0;47;19;68;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;9
+489;"Disperse Dyes";"Coralene Violet MD";"Coralene Violet MD";0.0;1.2;52;19;83;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;45
+490;"Disperse Dyes";"Coralene Violet S3R";"Coralene Violet S3R";0.0;2.0;57;33;81;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;64
+533;"Disperse Dyes";"Coralene Yell.Bro.REL";"Coralene Yell.Bro.REL";0.0;8.0;151;53;18;360;35;10;9;0;0.0;0.0;1;1.0;100.0;0;0;96
+491;"Disperse Dyes";"CORALENE YELLOW 3GE";"Coralene Yellow 3GE";0.0;3.0;233;183;0;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;82
+529;"Disperse Dyes";"Coralene Yellow 4GNLSE";"Coralene Yellow 4GNLSE";0.0;4.0;255;199;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;92
+539;"Disperse Dyes";"Coralene Yellow AT-2R";"Coralene Yellow AT-2R";0.0;8.0;225;130;0;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;102
+540;"Disperse Dyes";"Coralene Yellow AT-BR";"Coralene Yellow AT-BR";0.0;8.0;153;53;1;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;103
+541;"Disperse Dyes";"Coralene Yellow AT-GL";"Coralene Yellow AT-GL";0.0;8.0;255;188;0;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;101
+492;"Disperse Dyes";"CORALENE YELLOW BROW-0";"Coralene Yellow Brown XF";0.0;3.6;149;50;7;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;22
+493;"Disperse Dyes";"Coralene Yellow Brow-001";"Coralene Yellow Brown HP-2R";0.0;8.0;141;46;9;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;3
+494;"Disperse Dyes";"Coralene Yellow Brow-002";"Coralene Yellow Brown MD";0.0;2.7;160;55;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;40
+495;"Disperse Dyes";"Coralene Yellow Brow-003";"Coralene Yellow Brown 2RLS 150%";0.0;3.3;161;56;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;61
+542;"Disperse Dyes";"Coralene Yellow Brown ";"Coralene Yellow Brown AT-FL";0.0;6.6;155;53;3;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;104
+496;"Disperse Dyes";"Coralene Yellow C4G H/C";"Coralene Yellow C4G H/C";0.0;2.0;243;200;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;72
+497;"Disperse Dyes";"Coralene Yellow HP-GS";"Coralene Yellow HP-GS";0.0;2.0;255;232;0;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;0
+498;"Disperse Dyes";"Coralene Yellow MD";"Coralene Yellow MD";0.0;1.575;255;220;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;39
+499;"Disperse Dyes";"CORALENE YELLOW XF";"Coralene Yellow XF";0.0;4.0;255;217;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;21
+517;"Disperse Dyes";"Disperse Blue S";"Disperse Blue S";0.0;6.0;27;56;117;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;86
+518;"Disperse Dyes";"Disperse Blue SFN 200%";"Disperse Blue SFN 200%";0.0;6.0;18;25;44;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;87
+530;"Disperse Dyes";"Disperse Rea A";"Disperse Rea A";0.0;4.0;141;17;38;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;93
+531;"Disperse Dyes";"Disperse Red B.";"Disperse Red B.";0.0;4.0;118;12;35;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;94
+500;"Disperse Dyes";"H2O";"H2O";0.0;1.0;210;210;255;360;35;10;2;0;0.0;0.0;3;1.0;1.0;0;0;1
+274;"Reactive Warm";"Coracare Black EF";"Coracare Black EF";0.0;8.0;25;32;34;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;136
+281;"Reactive Warm";"Coracare Blue EF";"Coracare Blue EF";0.0;12.0;15;36;40;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;134
+275;"Reactive Warm";"Coracare Carmine EF";"Coracare Carmine EF";0.0;8.0;108;20;24;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;131
+273;"Reactive Warm";"Coracare Green EF";"Coracare Green EF";0.0;10.0;19;39;43;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;133
+276;"Reactive Warm";"Coracare Navy EF";"Coracare Navy EF";0.0;10.0;17;28;36;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;135
+277;"Reactive Warm";"Coracare Orange EF";"Coracare Orange EF";0.0;8.0;178;58;0;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;129
+280;"Reactive Warm";"Coracare Red EF";"Coracare Red EF";0.0;11.25;146;12;58;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;130
+272;"Reactive Warm";"Coracare Scarlet EF";"Coracare Scarlet EF";0.0;10.0;116;22;18;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;132
+164;"Reactive Warm";"Corafix Black CT-WFL";"Corafix Black CT-WFL";0.0;10.0;17;24;27;360;35;10;14;0;0.0;0.0;1;0.0;100.0;0;0;79
+165;"Reactive Warm";"Corafix Black GD-N";"Corafix Black GD-N";0.0;10.0;22;27;28;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;56
+166;"Reactive Warm";"Corafix Black GD-NN";"Corafix Black GD-NN";0.0;10.0;21;26;27;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;57
+167;"Reactive Warm";"Corafix Black GD-NNX";"Corafix Black GD-NNX";0.0;8.0;22;31;35;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;59
+283;"Reactive Warm";"Corafix Black GDE";"Corafix Black GDE";0.0;12.0;18;22;22;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;54
+285;"Reactive Warm";"Corafix Black GDNX";"Corafix Black GDNX";0.0;12.0;27;31;32;360;35;10;8;0;0.0;0.0;1;0.0;100.0;0;0;58
+284;"Reactive Warm";"Corafix Black GDRE";"Corafix Black GDRE";0.0;12.0;18;21;20;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;55
+168;"Reactive Warm";"Corafix Black Xd";"Corafix Black XD";0.0;12.0;20;27;29;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;117
+169;"Reactive Warm";"Corafix Black XD-G";"Corafix Black XD-G";0.0;8.0;17;24;24;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;120
+282;"Reactive Warm";"Corafix Black XD-R";"Corafix Black XD-R";0.0;10.0;17;21;20;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;121
+309;"Reactive Warm";"Corafix Black XD-RN";"Corafix Black XD-RN";0.0;12.0;18;23;22;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;122
+295;"Reactive Warm";"Corafix Black XD-SF";"Corafix Black XD-SF";0.0;12.0;18;23;23;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;118
+170;"Reactive Warm";"Corafix Black XD-WF";"Corafix Black XD-WF";0.0;9.0;20;27;27;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;119
+293;"Reactive Warm";"Corafix Blue ECO PLUS";"Corafix Blue ECO PLUS";0.0;10.0;15;42;58;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;142
+279;"Reactive Warm";"CORAFIX BLUE FG";"CORAFIX BLUE FG";0.0;10.0;0;63;120;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;75
+287;"Reactive Warm";"Corafix Blue ME2R";"Corafix Blue ME2R";0.0;10.0;0;37;83;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;137
+171;"Reactive Warm";"Corafix Blue MERS 150%";"Corafix Blue MERS 150%";0.0;11.75;17;43;82;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;76
+303;"Reactive Warm";"Corafix Blue RP";"Corafix Blue RP";0.0;10.0;12;40;80;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;151
+172;"Reactive Warm";"Corafix Blue XB-R";"Corafix Blue XB-R";0.0;5.0;2;46;104;360;35;10;7;0;0.0;0.0;1;0.0;100.0;0;0;21
+163;"Reactive Warm";"Corafix Blue XD";"Corafix Blue XD";0.0;12.0;13;40;64;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;112
+173;"Reactive Warm";"Corafix Blue XX-B";"Corafix Blue XX-B";0.0;10.0;6;77;162;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;22
+174;"Reactive Warm";"CORAFIX BROWN XD";"Corafix Brown XD";0.0;9.0;107;35;14;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;116
+175;"Reactive Warm";"Corafix Carmine XD";"Corafix Carmine XD";0.0;9.0;81;21;22;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;110
+297;"Reactive Warm";"Corafix Cherry Red 3G";"Corafix Cherry Red 3G";0.0;12.0;87;15;12;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;143
+269;"Reactive Warm";"Corafix Chily Red XD";"Corafix Chily Red XD";0.0;8.0;123;7;43;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;109
+176;"Reactive Warm";"Corafix Dark Blue GD-R";"Corafix Dark Blue GD-R";0.0;7.0;17;37;52;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;51
+177;"Reactive Warm";"Corafix Dark Blue SLT";"Corafix Dark Blue SLT";0.0;10.0;21;41;61;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;77
+178;"Reactive Warm";"Corafix Dark Grey XD-2G";"Corafix Dark Grey XD-2G";0.0;12.0;15;36;40;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;113
+304;"Reactive Warm";"Corafix Dk. Blue RP";"Corafix Dk. Blue RP";0.0;10.0;11;33;55;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;152
+179;"Reactive Warm";"Corafix G. Yellow MER ";"Corafix G. Yellow MER 150%";0.0;10.5;244;129;0;360;35;10;14;0;0.0;0.0;1;0.0;100.0;0;0;63
+299;"Reactive Warm";"Corafix Gold RP";"Corafix Gold RP";0.0;10.0;240;127;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;145
+306;"Reactive Warm";"Corafix Grey RP";"Corafix Grey RP";0.0;10.0;35;42;53;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;156
+180;"Reactive Warm";"Corafix Jet Black GD-R";"Corafix Jet Black GD-R";0.0;16.5;19;22;22;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;60
+311;"Reactive Warm";"CORAFIX JET BLACK GDG 11";"CORAFIX JET BLACK GDG 110%";0.0;10.0;19;27;26;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;61
+290;"Reactive Warm";"Corafix Lum. Yellow XXB";"Corafix Lum. Yellow XXB";0.0;12.0;240;243;14;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;14
+307;"Reactive Warm";"Corafix Maroon RP";"Corafix Maroon RP";0.0;10.0;78;14;17;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;150
+181;"Reactive Warm";"Corafix Navy Blue SFB";"Corafix Navy Blue SFB";0.0;8.58;18;42;60;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;78
+182;"Reactive Warm";"CORAFIX NAVY GD-B";"Corafix Navy GDB";0.0;7.0;16;32;44;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;53
+183;"Reactive Warm";"Corafix Navy GD-G";"Corafix Navy GD-G";0.0;10.5;12;28;37;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;52
+313;"Reactive Warm";"Corafix Navy RP-G";"Corafix Navy RP-G";0.0;12.0;13;23;29;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;155
+314;"Reactive Warm";"Corafix Navy RP-R";"Corafix Navy RP-R";0.0;10.0;14;23;30;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;154
+294;"Reactive Warm";"Corafix Navy XBN";"Corafix Navy XBN";0.0;6.0;9;30;47;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;23
+184;"Reactive Warm";"CORAFIX NAVY XD";"Corafix Navy XD";0.0;10.5;16;29;42;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;114
+185;"Reactive Warm";"Corafix Navy XD-G";"Corafix Navy XD-G";0.0;10.5;12;28;37;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;115
+186;"Reactive Warm";"Corafix Orange GD-3R";"Corafix Orange GD-3R";0.0;7.0;168;56;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;42
+187;"Reactive Warm";"CORAFIX ORANGE ME2R 150%";"CORAFIX ORANGE ME2R 150%";0.0;7.0;215;68;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;64
+312;"Reactive Warm";"Corafix Orange ME2RN 1";"Corafix Orange ME2RN 150%";0.0;10.0;211;65;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;65
+300;"Reactive Warm";"Corafix Orange RP";"Corafix Orange RP";0.0;10.0;205;59;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;146
+188;"Reactive Warm";"CORAFIX ORANGE XB-3G";"Corafix Orange XB-3G";0.0;12.0;197;56;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;17
+296;"Reactive Warm";"Corafix Orange XD-4R";"Corafix Orange XD-4R";0.0;12.0;113;30;7;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;106
+189;"Reactive Warm";"Corafix Orange XD-WF";"Corafix Orange XD-WF";0.0;7.0;137;38;0;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;105
+315;"Reactive Warm";"Corafix Red Brown RP";"Corafix Red Brown RP";0.0;10.0;132;33;12;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;147
+190;"Reactive Warm";"Corafix Red GD-2B";"Corafix Red GD-2B";0.0;10.8;123;19;50;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;47
+191;"Reactive Warm";"Corafix Red GD-2G";"Corafix Red GD-2G";0.0;7.0;145;18;21;360;35;10;14;0;0.0;0.0;1;0.0;100.0;0;0;45
+192;"Reactive Warm";"Corafix Red GD-B";"Corafix Red GD-B";0.0;9.75;130;19;44;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;46
+193;"Reactive Warm";"Corafix Red GD-IN";"Corafix Red GD-IN";0.0;7.0;156;18;73;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;44
+194;"Reactive Warm";"CORAFIX RED HR";"CORAFIX RED HR";0.0;8.58;133;8;39;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;67
+310;"Reactive Warm";"Corafix Red ME2G 150%";"Corafix Red ME2G 150%";0.0;12.0;167;22;48;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;68
+195;"Reactive Warm";"Corafix Red ME3B";"Corafix Red ME3B";0.0;9.5;159;12;38;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;69
+196;"Reactive Warm";"Corafix Red ME4B 150%";"Corafix Red ME4B 150%";0.0;10.0;149;18;69;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;70
+197;"Reactive Warm";"Corafix Red ME6B";"Corafix Red ME6B";0.0;10.8;129;10;55;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;71
+301;"Reactive Warm";"Corafix Red RP";"Corafix Red RP";0.0;10.0;121;13;56;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;148
+302;"Reactive Warm";"Corafix Red RP-N";"Corafix Red RP-N";0.0;10.0;128;13;57;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;149
+198;"Reactive Warm";"Corafix Red XB-4B";"Corafix Red XB-4B";0.0;12.0;139;7;51;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;19
+199;"Reactive Warm";"Corafix Red XB-6B";"Corafix Red XB-6B";0.0;12.0;112;5;39;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;20
+200;"Reactive Warm";"Corafix Red XD-2B";"Corafix Red XD-2B";0.0;12.0;104;13;35;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;107
+201;"Reactive Warm";"Corafix Red XD-WF";"Corafix Red XD-WF";0.0;9.0;82;17;16;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;108
+202;"Reactive Warm";"CORAFIX ROYAL BLUE 2R";"CORAFIX ROYAL BLUE 2R";0.0;5.0;2;46;104;360;35;10;7;0;0.0;0.0;1;0.0;100.0;0;0;72
+305;"Reactive Warm";"Corafix Royal RP";"Corafix Royal RP";0.0;10.0;0;49;108;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;153
+203;"Reactive Warm";"Corafix Rubine GD-B";"Corafix Rubine GD-B";0.0;7.0;102;14;30;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;48
+204;"Reactive Warm";"Corafix Rubine GD-N";"Corafix Rubine GD-N";0.0;8.0;85;13;20;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;49
+205;"Reactive Warm";"Corafix Scarlet GD-R";"Corafix Scarlet GD-R";0.0;7.0;155;24;21;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;43
+318;"Reactive Warm";"Corafix Scarlet ME2G";"Corafix Scarlet ME2G";0.0;12.0;154;16;12;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;66
+289;"Reactive Warm";"Corafix Scarlet WN ";"Corafix Scarlet WN";0.0;6.0;79;19;13;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;139
+206;"Reactive Warm";"Corafix Scarlet XB-2G";"Corafix Scarlet XB-2G";0.0;12.0;146;17;14;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;18
+207;"Reactive Warm";"Corafix Sky Blue G";"Corafix Sky Blue G";0.0;5.0;0;64;126;360;35;10;7;0;0.0;0.0;1;0.0;100.0;0;0;73
+270;"Reactive Warm";"Corafix Sky Blue GN.";"Corafix Sky Blue GN.";0.0;12.0;0;41;97;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;74
+208;"Reactive Warm";"Corafix Ultra Navy G-0";"Corafix Ultra Navy GD-SB";0.0;10.0;15;21;29;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;128
+209;"Reactive Warm";"Corafix Ultra Navy GD-";"Corafix Ultra Navy GD-SR";0.0;10.0;14;22;28;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;127
+210;"Reactive Warm";"Corafix Ultra Orange GD";"Corafix Ultra Orange GD";0.0;10.0;143;35;0;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;124
+211;"Reactive Warm";"Corafix Ultra Red GD";"Corafix Ultra Red GD";0.0;10.0;129;5;38;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;125
+212;"Reactive Warm";"Corafix Ultra Wine GD";"Corafix Ultra Wine GD";0.0;10.0;80;14;15;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;126
+213;"Reactive Warm";"Corafix Ultra Yellow GD";"Corafix Ultra Yellow GD";0.0;10.0;234;112;0;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;123
+214;"Reactive Warm";"Corafix Violet GD-B";"Corafix Violet GD-B";0.0;6.0;94;21;77;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;50
+308;"Reactive Warm";"Corafix Wine XD.";"Corafix Wine XD.";0.0;8.0;81;14;16;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;111
+215;"Reactive Warm";"Corafix Yellow GD-3R";"Corafix Yellow GD-3R";0.0;9.48;246;128;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;41
+216;"Reactive Warm";"Corafix Yellow GD-R";"Corafix Yellow GD-R";0.0;7.0;224;120;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;40
+217;"Reactive Warm";"CORAFIX YELLOW ME4G 150%";"CORAFIX YELLOW ME4G 150%";0.0;9.5;255;207;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;62
+298;"Reactive Warm";"Corafix Yellow RP";"Corafix Yellow RP";0.0;10.0;226;114;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;144
+218;"Reactive Warm";"Corafix Yellow XB-3GE";"Corafix Yellow XB-3GE";0.0;9.5;255;207;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;15
+219;"Reactive Warm";"Corafix Yellow XB-GC";"Corafix Yellow XB-GC";0.0;12.0;255;201;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;16
+220;"Reactive Warm";"Corafix yellow xd";"Corafix Yellow XD";0.0;9.0;239;129;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;103
+221;"Reactive Warm";"Corafix Yellow XD-R-001";"Corafix Yellow XD-R";0.0;9.0;233;120;0;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;104
+222;"Reactive Warm";"Coralite Blue FLR";"Coralite Blue FLR";0.0;12.0;15;50;92;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;13
+223;"Reactive Warm";"CORALITE BLUE G";"Coralite Blue G";0.0;4.05;0;72;125;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;4
+224;"Reactive Warm";"CORALITE BLUE GR";"Coralite Blue GR";0.0;7.05;16;46;88;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;6
+225;"Reactive Warm";"CORALITE BLUE N";"Coralite Blue N";0.0;4.05;20;66;115;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;5
+162;"Reactive Warm";"Coralite Brill. Red FL";"Coralite Brill. Red FL-G";0.0;7.0;166;23;63;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;12
+226;"Reactive Warm";"Coralite G. Yellow R";"Coralite G. Yellow R";0.0;1.5;219;117;9;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;2
+227;"Reactive Warm";"Coralite G.Yellow FL-NP";"Coralite G.Yellow FL-NP";0.0;8.0;207;102;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;7
+228;"Reactive Warm";"CORALITE RED B";"Coralite Red B";0.0;4.2;145;43;93;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;3
+229;"Reactive Warm";"Coralite Red FL-2B";"Coralite Red FL-2B";0.0;10.0;122;17;57;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;10
+278;"Reactive Warm";"Coralite Red FL-3G";"Coralite Red FL-3G";0.0;10.0;142;13;21;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;11
+230;"Reactive Warm";"Coralite Yellow 2R";"Coralite Yellow 2R";0.0;1.5;243;140;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;32;0
+231;"Reactive Warm";"Coralite Yellow FL2R";"Coralite Yellow FL2R";0.0;8.0;241;123;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;8
+232;"Reactive Warm";"Coralite Yellow FLG";"Coralite Yellow FLG";0.0;10.0;242;130;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;9
+292;"Reactive Warm";"Corazol Black B 133";"Corazol Black B 133";0.0;10.0;14;23;29;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;141
+233;"Reactive Warm";"CORAZOL BLACK B 133%";"Corazol Black B 133%";0.0;10.0;14;23;29;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;98
+286;"Reactive Warm";"Corazol Black B 150%";"Corazol Black B 150%";0.0;8.0;12;24;34;360;35;10;7;0;0.0;0.0;1;0.0;100.0;0;0;99
+234;"Reactive Warm";"Corazol Black GSA";"Corazol Black GSA";0.0;10.0;19;28;31;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;102
+235;"Reactive Warm";"Corazol Black N 200%";"Corazol Black N 200%";0.0;16.0;20;27;30;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;100
+236;"Reactive Warm";"Corazol Black RL";"Corazol Black RL";0.0;8.0;38;44;51;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;101
+237;"Reactive Warm";"Corazol Blue BB 133%";"Corazol Blue BB 133%";0.0;9.2;3;73;117;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;95
+238;"Reactive Warm";"CORAZOL BLUE RD";"Corazol Blue RD";0.0;5.0;17;48;68;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;39
+239;"Reactive Warm";"CORAZOL BLUE RFT";"Corazol Blue RFT";0.0;8.0;20;32;43;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;27
+240;"Reactive Warm";"Corazol Brill. Blue -0";"Corazol Brill. Blue RN";0.0;6.0;23;75;131;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;92
+241;"Reactive Warm";"Corazol Brill. Blue RN";"Corazol Brill. Blue RN 150%";0.0;9.6;7;65;128;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;93
+242;"Reactive Warm";"Corazol Brill. Red 3B";"Corazol Brill. Red 3B";0.0;11.25;146;12;58;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;87
+243;"Reactive Warm";"Corazol Brill. Yello-0";"Corazol Brill. Yellow GL";0.0;12.0;255;201;0;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;81
+244;"Reactive Warm";"Corazol carmine X-RFT";"Corazol Carmine X-RFT";0.0;9.0;95;17;20;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;34
+317;"Reactive Warm";"Corazol Cherry X-RFT";"Corazol Cherry X-RFT";0.0;12.0;98;13;21;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;33
+245;"Reactive Warm";"CORAZOL DEEP BLACK RFT";"Corazol Deep Black RFT";0.0;12.0;23;26;24;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;30
+246;"Reactive Warm";"CORAZOL G. YELLOW RFT";"Corazol G. Yellow RFT";0.0;6.0;238;140;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;24
+247;"Reactive Warm";"Corazol G. Yellow RNL ";"Corazol G. Yellow RNL 150%";0.0;9.0;239;139;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;83
+248;"Reactive Warm";"Corazol G.Yellow R";"Corazol G.Yellow R";0.0;7.0;197;98;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;84
+271;"Reactive Warm";"Corazol Grey RFT";"Corazol Grey RFT";0.0;12.0;13;40;64;360;35;10;10;0;0.0;0.0;1;0.0;100.0;0;0;28
+249;"Reactive Warm";"Corazol Navy Blue GG 1";"Corazol Navy Blue GG 133%";0.0;7.5;10;27;33;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;94
+250;"Reactive Warm";"CORAZOL NAVY RFT";"Corazol Navy RFT";0.0;8.0;20;27;32;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;29
+251;"Reactive Warm";"Corazol Orange 3R";"Corazol Orange 3R";0.0;11.0;187;56;38;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;85
+252;"Reactive Warm";"Corazol Orange RD";"Corazol Orange RD";0.0;5.4;205;60;15;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;37
+253;"Reactive Warm";"CORAZOL ORANGE RFT";"Corazol Orange RFT";0.0;6.4;220;94;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;25
+254;"Reactive Warm";"Corazol Red 5B H/C";"Corazol Red 5B H/C";0.0;10.0;168;48;100;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;86
+255;"Reactive Warm";"Corazol Red BB";"Corazol Red BB";0.0;8.0;151;24;61;360;35;10;9;0;0.0;0.0;1;0.0;100.0;0;0;90
+288;"Reactive Warm";"Corazol Red C2G";"Corazol Red C2G";0.0;10.0;181;49;71;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;138
+256;"Reactive Warm";"Corazol Red RB 133%";"Corazol Red RB 133%";0.0;7.0;155;27;70;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;89
+257;"Reactive Warm";"Corazol Red RBL H/C";"Corazol Red RBL H/C";0.0;7.0;138;20;61;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;88
+258;"Reactive Warm";"CORAZOL RED RD";"Corazol Red RD";0.0;4.2;147;19;62;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;38
+259;"Reactive Warm";"CORAZOL RED RFT";"Corazol Red RFT";0.0;7.2;149;19;66;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;26
+260;"Reactive Warm";"Corazol Red X-RFT";"Corazol Red X-RFT";0.0;9.0;124;20;37;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;32
+316;"Reactive Warm";"Corazol Space X-RFT";"Corazol Space X-RFT";0.0;12.0;13;25;34;360;35;10;12;0;0.0;0.0;1;0.0;100.0;0;0;35
+261;"Reactive Warm";"Corazol Turquoise Bl-0";"Corazol Turquoise Blue 2GP";0.0;6.0;0;129;158;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;97
+262;"Reactive Warm";"Corazol Turquoise Blue";"Corazol Turquoise Blue G 266%";0.0;4.0;0;120;147;360;35;10;7;0;0.0;0.0;1;0.0;100.0;0;0;96
+263;"Reactive Warm";"cORAZOL VIOLET 5r h/c";"Corazol Violet 5R H/C";0.0;10.8;88;51;108;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;91
+264;"Reactive Warm";"Corazol Yellow FG";"Corazol Yellow FG";0.0;12.0;248;195;0;360;35;10;15;0;0.0;0.0;1;0.0;100.0;0;0;80
+265;"Reactive Warm";"Corazol Yellow GR";"Corazol Yellow GR";0.0;9.9;252;183;0;360;35;10;17;0;0.0;0.0;1;0.0;100.0;0;0;82
+266;"Reactive Warm";"CORAZOL YELLOW RD";"Corazol Yellow RD";0.0;3.0;229;125;0;360;35;10;13;0;0.0;0.0;1;0.0;100.0;0;0;36
+267;"Reactive Warm";"Corazol yellow X-RFT";"Corazol Yellow X-RFT";0.0;9.0;213;108;0;360;35;10;16;0;0.0;0.0;1;0.0;100.0;0;0;31
+268;"Reactive Warm";"H2O";"H2O";0.0;1.0;210;210;255;360;35;10;2;0;0.0;0.0;3;1.0;1.0;0;0;1
+291;"Reactive Warm";"Reactive Orange R";"Reactive Orange R";0.0;6.0;114;27;9;360;35;10;11;0;0.0;0.0;1;0.0;100.0;0;0;140

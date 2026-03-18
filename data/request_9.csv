@@ -1,0 +1,9 @@
+﻿"Affinity_ID";"Affinity_Name";"FiberGroup_ID";"Fiber_ID";"Fiber_Name";"FiberPart"
+"CO 100%";"CO 100%";"CO";"CO";"Cotton";100.0
+"CO50/PES50";"CO50/PES50";"CO/PES";"CO";"Cotton";50.0
+"CO50/PES50";"CO50/PES50";"CO/PES";"PES";"Polyester";50.0
+"COTTON KNITTED";"COTTON KNITTED";"CO";"CO";"Cotton";100.0
+"Knitted Polyester";"Knitted Polyester";"PES";"PES";"Polyester";100.0
+"Lin100";"Lin 100%";"Lin";"Lin";"Lin";100.0
+"NOTX";"NOTX";"NOTX";"NOTX";"F/NOTX";100.0
+"POLYAMIDE-FAB";"POLYAMIDE";"PA";"PA";"Polyamid";100.0

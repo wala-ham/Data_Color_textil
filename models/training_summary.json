@@ -1,0 +1,206 @@
+{
+  "db_recipes": 559,
+  "qtx_standards": 402,
+  "model1_metrics": {
+    "Corafix Reactif 60": {
+      "n": 337,
+      "dyes": {
+        "CORAFIX BLUE FG": {
+          "mae": 0.2812,
+          "r2": 0.838,
+          "n_used": 10
+        },
+        "Corafix Black GD-NNX": {
+          "mae": 2.4461,
+          "r2": -0.748,
+          "n_used": 9
+        },
+        "Corafix Blue MERS 150%": {
+          "mae": 0.1972,
+          "r2": 0.389,
+          "n_used": 259
+        },
+        "Corafix G. Yellow MER 150%": {
+          "mae": 0.1696,
+          "r2": 0.715,
+          "n_used": 82
+        },
+        "Corafix Navy GDB": {
+          "mae": 1.3396,
+          "r2": -2.16,
+          "n_used": 48
+        },
+        "Corafix Red ME4B 150%": {
+          "mae": 0.2094,
+          "r2": 0.591,
+          "n_used": 310
+        },
+        "Corafix Yellow GD-3R": {
+          "mae": 0.1774,
+          "r2": 0.497,
+          "n_used": 227
+        }
+      }
+    },
+    "Direct": {
+      "n": 119,
+      "dyes": {
+        "kemantina Bleu LGL300% / BRR": {
+          "mae": 0.0883,
+          "r2": 0.916,
+          "n_used": 54
+        },
+        "kemantina Brun L-AGL/GGL": {
+          "mae": 0.0358,
+          "r2": 0.768,
+          "n_used": 39
+        },
+        "kemantina Gris LGBN/ CGLL": {
+          "mae": 0.0622,
+          "r2": 0.038,
+          "n_used": 59
+        },
+        "kemantina Jaune L-SR/GR": {
+          "mae": 0.051,
+          "r2": 0.852,
+          "n_used": 71
+        },
+        "kemantina Noir L-CFAC/ VSF": {
+          "mae": 0.1752,
+          "r2": 0.961,
+          "n_used": 4
+        },
+        "kemantina Rouge L-BWS/BWS": {
+          "mae": 0.027,
+          "r2": 0.866,
+          "n_used": 103
+        },
+        "kemantina orange L-GL/GGL": {
+          "mae": 0.1086,
+          "r2": 0.424,
+          "n_used": 5
+        }
+      }
+    },
+    "Acid Dyes On Polyamide": {
+      "n": 41,
+      "dyes": {
+        "LEVASET GREY G": {
+          "mae": 0.0022,
+          "r2": 0.994,
+          "n_used": 14
+        },
+        "LEVASET NAVY R": {
+          "mae": 0.051,
+          "r2": 0.965,
+          "n_used": 18
+        },
+        "LEVASET RED G": {
+          "mae": 0.0182,
+          "r2": 0.968,
+          "n_used": 30
+        },
+        "LEVASET YELLOW 2R": {
+          "mae": 0.0202,
+          "r2": 0.968,
+          "n_used": 30
+        },
+        "LEVASET YELLOW 4GN": {
+          "mae": 0.0185,
+          "r2": 0.991,
+          "n_used": 4
+        },
+        "Levaset Blue 2R": {
+          "mae": 0.0451,
+          "r2": 0.967,
+          "n_used": 6
+        }
+      }
+    },
+    "Reactive Warm": {
+      "n": 36,
+      "dyes": {
+        "CORAFIX BLUE FG": {
+          "mae": 0.1493,
+          "r2": 0.677,
+          "n_used": 6
+        },
+        "CORAFIX ROYAL BLUE 2R": {
+          "mae": 0.0159,
+          "r2": 0.998,
+          "n_used": 10
+        },
+        "CORAFIX YELLOW ME4G 150%": {
+          "mae": 0.2319,
+          "r2": 0.566,
+          "n_used": 17
+        },
+        "Corafix Blue MERS 150%": {
+          "mae": 0.2348,
+          "r2": 0.414,
+          "n_used": 13
+        },
+        "Corafix G. Yellow MER 150%": {
+          "mae": 0.2483,
+          "r2": 0.841,
+          "n_used": 4
+        },
+        "Corafix Orange GD-3R": {
+          "mae": 0.0397,
+          "r2": 0.958,
+          "n_used": 4
+        },
+        "Corafix Red ME4B 150%": {
+          "mae": 0.0341,
+          "r2": 0.809,
+          "n_used": 22
+        },
+        "Corafix Yellow GD-3R": {
+          "mae": 0.0346,
+          "r2": 0.943,
+          "n_used": 7
+        },
+        "Corazol Turquoise Blue G 266%": {
+          "mae": 0.4603,
+          "r2": -0.247,
+          "n_used": 6
+        }
+      }
+    },
+    "Direct Bezema": {
+      "n": 26,
+      "dyes": {
+        "TUBANTIN BLEU BRR": {
+          "mae": 0.0499,
+          "r2": 0.933,
+          "n_used": 10
+        },
+        "TUBANTIN BRUN CGLL": {
+          "mae": 0.0081,
+          "r2": 0.983,
+          "n_used": 8
+        },
+        "TUBANTIN GRIS CGLL": {
+          "mae": 0.0073,
+          "r2": 0.979,
+          "n_used": 12
+        },
+        "TUBANTIN JAUNE GR": {
+          "mae": 0.0104,
+          "r2": 0.997,
+          "n_used": 13
+        },
+        "TUBANTIN RED BWS": {
+          "mae": 0.0055,
+          "r2": 0.984,
+          "n_used": 20
+        }
+      }
+    }
+  },
+  "model2_metrics": {
+    "n_pairs": 225,
+    "train_mae": 0.0462,
+    "cv_mae": 0.3157
+  }
+}
