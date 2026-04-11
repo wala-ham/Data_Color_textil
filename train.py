@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from utils.db_connector import DatacolorDB
 from utils.qtx_parser import parse_qtx
-from models.engine import RecipePredictor, CorrectionPredictor
+from models.engine_v2 import RecipePredictor, CorrectionPredictor
 
 
 def main():

@@ -1,0 +1,85 @@
+﻿page;client;teinture;couleur;article;n_tests;colorantset;dye1_name;dye1_g;dye1_pct_owf;dye2_name;dye2_g;dye2_pct_owf;dye3_name;dye3_g;dye3_pct_owf;dye4_name;dye4_g;dye4_pct_owf;total_g;total_pct_owf
+1;Gianna Brands;Reactif;LBA;Cottone;1;Corafix Reactif 60;Corafix Red ME4B 150%;0.006;0.12;Corafix Blue MERS 150%;0.031;0.62;;;;;;;0.037;0.74
+2;Gianna Brands;Reactif;B.a bleu clair;Lino;4;Corafix Reactif 60;Corafix Yellow GD-3R;0.0005;0.01;Corafix Red ME4B 150%;0.0002;0.004;Corafix Blue MERS 150%;0.031;0.62;;;;0.0317;0.634
+3;Dickson;Reactif;Giello;Lino;4;Corafix Reactif 60;Corafix Yellow GD-3R;0.024;0.48;Corafix Blue MERS 150%;0.0058;0.116;;;;;;;0.0298;0.596
+4;Veronica H6;Reactif;Beige P26;Lino;3;Corafix Reactif 60;Corafix Yellow GD-3R;0.028;0.56;Corafix Red ME4B 150%;0.0052;0.104;Corafix Blue MERS 150%;0.021;0.42;;;;0.0542;1.084
+5;Giemann;Reactif;D navy fonce;;2;Corafix Reactif 60;Corafix Yellow GD-3R;0.84;16.8;Corafix Red ME4B 150%;0.72;14.4;Corafix Navy GDB;3.5;70.0;;;;5.06;101.2
+6;Gimann;Reactif;B;Velour;2;Corafix Reactif 60;Corafix Yellow GD-3R;0.63;12.6;Corafix Red ME4B 150%;0.1;2.0;Corafix Blue MERS 150%;0.22;4.4;;;;0.95;19.0
+7;Gicamma;Reactif;H;Velour;2;Corafix Reactif 60;Corafix Yellow GD-3R;0.55;11.0;Corafix Red ME4B 150%;0.042;0.84;Corafix Blue MERS 150%;0.082;1.64;;;;0.674;13.48
+8;Gimann;Reactif;H moutarde;;6;Corafix Reactif 60;Corafix Yellow GD-3R;0.55;11.0;Corafix Red ME4B 150%;0.042;0.84;Corafix Blue MERS 150%;0.07;1.4;;;;0.662;13.24
+9;Giemme;Reactif;B;;3;Corafix Reactif 60;Corafix Yellow GD-3R;0.64;12.8;Corafix Red ME4B 150%;0.11;2.2;Corafix Blue MERS 150%;0.24;4.8;;;;0.99;19.8
+10;Gianna Brands;Reactif;N2;Lino;3;Corafix Reactif 60;Corafix Yellow GD-3R;0.53;10.6;Corafix Red ME4B 150%;0.046;0.92;Corafix Blue MERS 150%;0.036;0.72;;;;0.612;12.24
+11;Giemme Brands;Reactif;N Scura;Lino;2;Corafix Reactif 60;Corafix Yellow GD-3R;0.04;0.8;Corafix Red ME4B 150%;0.134;2.68;Corafix Blue MERS 150%;0.85;17.0;;;;1.024;20.48
+12;Giemme Brands;Reactif;c.d;Lino;3;Corafix Reactif 60;Corafix Yellow GD-3R;0.31;6.2;Corafix Red ME4B 150%;0.18;3.6;Corafix Blue MERS 150%;0.63;12.6;;;;1.12;22.4
+13;Giemme Brands;Reactif;I fuchsia;Lino;7;Corafix Reactif 60;Corafix Yellow GD-3R;0.025;0.5;Corafix Red ME4B 150%;0.55;11.0;Corafix Rubine GD-N;0.31;6.2;;;;0.885;17.7
+14;Giemme Brands;Reactif;S1;Lino;6;Corafix Reactif 60;Corafix Yellow GD-3R;0.03;0.6;Corafix Red ME4B 150%;0.0082;0.164;Corafix Blue MERS 150%;0.011;0.22;;;;0.0492;0.984
+15;Giemme Brands;Reactif;R1;Lino;4;Corafix Reactif 60;Corafix Yellow GD-3R;1.1;22.0;Corafix Red ME4B 150%;0.55;11.0;Corafix Blue MERS 150%;0.74;14.8;;;;2.39;47.8
+16;Tela Blue;Reactif;Sabbia;Bernard;4;Corafix Reactif 60;Corafix Yellow GD-3R;0.18;3.6;Corafix Red ME4B 150%;0.064;1.28;Corafix Blue MERS 150%;0.14;2.8;;;;0.384;7.68
+17;Tela Blue;Reactif;Marrone;Bernard;5;Corafix Reactif 60;Corafix Yellow GD-3R;0.84;16.8;Corafix Red ME4B 150%;0.4;8.0;Corafix Blue MERS 150%;0.84;16.8;;;;2.08;41.6
+18;Raffaello Rossi;Directe;19.1015;Lawton;4;Direct;kemantina Jaune L-SR/GR;0.66;13.2;kemantina Rouge L-BWS/BWS;0.38;7.6;kemantina Gris LGBN/ CGLL;0.97;19.4;;;;2.01;40.2
+19;Giemme Brands;Reactif;Y2 noir;Cottone;1;Corafix Reactif 60;Corafix Black GD-NNX;6.0;120.0;;;;;;;;;;6.0;120.0
+21;Raffaello Rossi;Directe;525;9392;7;Direct;kemantina Jaune L-SR/GR;0.016;0.32;kemantina Rouge L-BWS/BWS;0.014;0.28;kemantina Gris LGBN/ CGLL;0.014;0.28;;;;0.044;0.88
+22;Raffaello Rossi;Directe;B.19;9392;6;Direct;kemantina Rouge L-BWS/BWS;0.0005;0.01;kemantina Bleu LGL300% / BRR;0.018;0.36;kemantina Jaune L-SR/GR;0.0005;0.01;;;;0.019;0.38
+23;Raffaello Rossi;Directe;925;9392;8;Direct;kemantina Brun L-AGL/GGL;0.015;0.3;kemantina Rouge L-BWS/BWS;0.0013;0.026;kemantina Gris LGBN/ CGLL;0.014;0.28;;;;0.0303;0.606
+24;Raffaello Rossi;Directe;612;9392;5;Direct;kemantina Brun L-AGL/GGL;0.14;2.8;kemantina Rouge L-BWS/BWS;0.018;0.36;kemantina Gris LGBN/ CGLL;0.13;2.6;;;;0.288;5.76
+25;Schera;Directe;527;9564;3;Direct;kemantina Brun L-AGL/GGL;0.062;1.24;kemantina Rouge L-BWS/BWS;0.024;0.48;kemantina Gris LGBN/ CGLL;0.042;0.84;;;;0.128;2.56
+26;Schera;Directe;631;9564;4;Direct;kemantina Brun L-AGL/GGL;0.3;6.0;kemantina Rouge L-BWS/BWS;0.046;0.92;kemantina Gris LGBN/ CGLL;0.09;1.8;kemantina Jaune L-SR/GR;0.06;1.2;0.496;9.92
+27;Clara;Directe;f12-16-013;6628;4;Direct;kemantina Brun L-AGL/GGL;0.045;0.9;kemantina Jaune L-SR/GR;0.0022;0.044;kemantina Gris LGBN/ CGLL;0.035;0.7;;;;0.0822;1.644
+28;Schera;Directe;16-A310;9392;3;Direct;kemantina Brun L-AGL/GGL;0.14;2.8;kemantina Rouge L-BWS/BWS;0.01;0.2;kemantina Gris LGBN/ CGLL;0.039;0.78;;;;0.189;3.78
+29;Schera;Directe;650 Tabacco;6628;3;Direct;kemantina Brun L-AGL/GGL;0.84;16.8;kemantina Rouge L-BWS/BWS;1.11;22.2;kemantina Bleu LGL300% / BRR;0.42;8.4;;;;2.37;47.4
+30;Scheca;Reactif;990 noir;6027;3;Corafix Reactif 60;Corafix Black GD-NNX;7.0;140.0;Corafix Red ME4B 150%;0.5;10.0;;;;;;;7.5;150.0
+31;Schera;Directe;649;6564;2;Direct;kemantina Jaune L-SR/GR;1.1;22.0;kemantina Rouge L-BWS/BWS;0.63;12.6;kemantina Bleu LGL300% / BRR;0.57;11.4;;;;2.3;46.0
+32;Schera;Directe;744;9623;3;Direct;kemantina Brun L-AGL/GGL;0.19;3.8;kemantina Jaune L-SR/GR;0.013;0.26;kemantina Gris LGBN/ CGLL;0.22;4.4;;;;0.423;8.46
+33;Schera;Directe;orchid 518;9404;3;Direct;kemantina Jaune L-SR/GR;0.015;0.3;kemantina Rouge L-BWS/BWS;0.015;0.3;kemantina Gris LGBN/ CGLL;0.0045;0.09;;;;0.0345;0.69
+34;Giemme Brands;Reactif;E9 navy;Cottone;2;Corafix Reactif 60;Corafix Yellow GD-3R;0.39;7.8;Corafix Red ME4B 150%;0.64;12.8;Corafix Navy GDB;1.5;30.0;;;;2.53;50.6
+35;Giemme Brands;Reactif;Q4;Cottone;1;Corafix Reactif 60;Corafix Yellow GD-3R;0.6;12.0;Corafix Red ME4B 150%;0.032;0.64;Corafix Blue MERS 150%;0.037;0.74;;;;0.669;13.38
+36;Tela Blue;Reactif;Risotto;Putter;7;Corafix Reactif 60;Corafix Yellow GD-3R;0.36;7.2;Corafix Red ME4B 150%;0.105;2.1;Corafix Blue MERS 150%;0.21;4.2;;;;0.675;13.5
+37;Tela Blue;Reactif;Verde;Potter;7;Corafix Reactif 60;Corafix Yellow GD-3R;0.83;16.6;Corafix Red ME4B 150%;0.24;4.8;Corafix Blue MERS 150%;0.49;9.8;;;;1.56;31.2
+38;Brooks Brothers;Reactif;Incena Ko.Nolo;Skippa;5;Corafix Reactif 60;Corafix Yellow GD-3R;0.14;2.8;Corafix Red ME4B 150%;0.043;0.86;Corafix Blue MERS 150%;0.045;0.9;;;;0.228;4.56
+39;Brooks Brothers;Reactif;Sn Dried Tomato;Skippa;6;Corafix Reactif 60;Corafix Yellow GD-3R;0.82;16.4;Corafix Red ME4B 150%;1.8;36.0;Corafix Blue MERS 150%;0.24;4.8;;;;2.86;57.2
+40;Brooks Brothers;Reactif;Beige Boggi;Epic;5;Corafix Reactif 60;Corafix Yellow GD-3R;0.1;2.0;Corafix Red ME4B 150%;0.039;0.78;Corafix Blue MERS 150%;0.0043;0.086;;;;0.1433;2.866
+41;Brooks Brothers;Reactif;A1-3923 Navy;Skippa;6;Corafix Reactif 60;Corafix Yellow GD-3R;0.3;6.0;Corafix Red ME4B 150%;0.6;12.0;Corafix Navy GDB;1.45;29.0;;;;2.35;47.0
+42;Brooks Brothers;Reactif;V3-0404;Lent;4;Corafix Reactif 60;Corafix Yellow GD-3R;0.052;1.04;Corafix Red ME4B 150%;0.004;0.08;Corafix Blue MERS 150%;0.026;0.52;;;;0.082;1.64
+43;Brooks Brothers;Reactif;A6 Nolo;Lont;5;Corafix Reactif 60;Corafix Yellow GD-3R;0.154;3.08;Corafix Red ME4B 150%;0.043;0.86;Corafix Blue MERS 150%;0.0065;0.13;;;;0.2035;4.07
+44;Brooks Brothers;Reactif;A8 Decora Sky;Skippa;9;Corafix Reactif 60;Corafix Yellow GD-3R;0.15;3.0;Corafix Red ME4B 150%;0.038;0.76;Corafix Blue MERS 150%;0.14;2.8;;;;0.328;6.56
+45;Brooks Brothers;Reactif;A9 Vert;Micro;3;Corafix Reactif 60;Corafix Yellow GD-3R;0.16;3.2;Corafix Red ME4B 150%;0.52;10.4;Corafix Blue MERS 150%;2.4;48.0;;;;3.08;61.6
+46;Brooks Brothers;Reactif;6943 Tabcela;Gabardine;4;Corafix Reactif 60;Corafix Yellow GD-3R;1.1;22.0;Corafix Red ME4B 150%;0.24;4.8;Corafix Blue MERS 150%;0.42;8.4;;;;1.76;35.2
+47;Brooks Brothers;Reactif;Military;Combout;7;Corafix Reactif 60;Corafix Yellow GD-3R;0.39;7.8;Corafix Red ME4B 150%;0.061;1.22;Corafix Blue MERS 150%;0.4;8.0;;;;0.851;17.02
+48;Brooks Brothers;Reactif;Pink B3-3001;Skipper;3;Corafix Reactif 60;Corafix Yellow GD-3R;0.013;0.26;Corafix Red ME4B 150%;0.032;0.64;Corafix Blue MERS 150%;0.01;0.2;;;;0.055;1.1
+49;Brooks Brothers;Reactif;A946 Khaki;Skipper;3;Corafix Reactif 60;Corafix Yellow GD-3R;0.22;4.4;Corafix Red ME4B 150%;0.045;0.9;Corafix Blue MERS 150%;0.14;2.8;;;;0.405;8.1
+50;Brooks Brothers;Reactif;N5 JS-Voo;Micro;7;Corafix Reactif 60;Corafix Yellow GD-3R;0.0026;0.052;Corafix Blue MERS 150%;0.08;1.6;;;;;;;0.0826;1.652
+51;Brooks Brothers;Reactif;H6 BL navy;Skipper;3;Corafix Reactif 60;Corafix Yellow GD-3R;0.135;2.7;Corafix Red ME4B 150%;0.42;8.4;Corafix Navy GDB;1.13;22.6;;;;1.685;33.7
+52;Brooks Brothers;Reactif;Navy 4362;Gabardine;5;Corafix Reactif 60;Corafix Yellow GD-3R;0.55;11.0;Corafix Red ME4B 150%;0.5;10.0;Corafix Navy GDB;1.3;26.0;;;;2.35;47.0
+53;Tela Blue;Reactif;Moda;Karl;5;Corafix Reactif 60;Corafix Yellow GD-3R;0.35;7.0;Corafix Red ME4B 150%;0.084;1.68;Corafix Blue MERS 150%;0.35;7.0;;;;0.784;15.68
+54;Tela Blue;Directe;Chiacuro;Karl;4;Corafix Reactif 60;Corafix Yellow GD-3R;0.14;2.8;Corafix Red ME4B 150%;0.035;0.7;Corafix Blue MERS 150%;0.12;2.4;;;;0.295;5.9
+55;Tela Blue;Reactif;Blue O navy;;5;Corafix Reactif 60;Corafix Yellow GD-3R;0.64;12.8;Corafix Red ME4B 150%;0.69;13.8;Corafix Navy GDB;4.34;86.8;;;;5.67;113.4
+56;Brooks Brothers;Reactif;3590 Holiday;Monterigo;4;Corafix Reactif 60;Corafix Yellow GD-3R;0.52;10.4;Corafix Red ME4B 150%;0.136;2.72;Corafix Blue MERS 150%;0.39;7.8;;;;1.046;20.92
+57;Brooks Brothers;Reactif;3590 v2;vb;3;Corafix Reactif 60;Corafix Yellow GD-3R;0.56;11.2;Corafix Red ME4B 150%;0.28;5.6;Corafix Blue MERS 150%;0.42;8.4;;;;1.26;25.2
+58;Brooks Brothers;Reactif;6386;caeli;2;Corafix Reactif 60;Corafix Yellow GD-3R;1.91;38.2;Corafix Red ME4B 150%;1.1;22.0;Corafix Blue MERS 150%;0.33;6.6;;;;3.34;66.8
+59;Boggi Milano;Directe;Mud directe;Qalina;3;Direct;kemantina Jaune L-SR/GR;0.16;3.2;kemantina Rouge L-BWS/BWS;0.092;1.84;kemantina Gris LGBN/ CGLL;0.17;3.4;;;;0.422;8.44
+60;Boggi Milano;Directe;Charcoal;4057;3;Direct;kemantina Jaune L-SR/GR;0.45;9.0;kemantina Rouge L-BWS/BWS;0.44;8.8;kemantina Gris LGBN/ CGLL;2.3;46.0;;;;3.19;63.8
+61;Brooks Brothers;Reactif;Sage;Micro;5;Corafix Reactif 60;Corafix Yellow GD-3R;0.48;9.6;Corafix Red ME4B 150%;0.14;2.8;Corafix Blue MERS 150%;0.5;10.0;;;;1.12;22.4
+62;Brooks Brothers;Reactif;Beige;Hodge;3;Corafix Reactif 60;Corafix Yellow GD-3R;0.35;7.0;Corafix Red ME4B 150%;0.088;1.76;Corafix Blue MERS 150%;0.15;3.0;;;;0.588;11.76
+63;Brooks Brothers;Reactif;Blue navy;M+S;5;Corafix Reactif 60;Corafix Yellow GD-3R;0.135;2.7;Corafix Red ME4B 150%;0.35;7.0;Corafix Navy GDB;2.18;43.6;;;;2.665;53.3
+64;Boggi;Directe;Brown;Servbo;7;Direct;kemantina Brun L-AGL/GGL;1.25;25.0;kemantina Rouge L-BWS/BWS;0.5;10.0;kemantina Bleu LGL300% / BRR;0.75;15.0;;;;2.5;50.0
+65;Boggi Milano;Reactif;Mud;Servbo;6;Corafix Reactif 60;Corafix Yellow GD-3R;0.25;5.0;Corafix Red ME4B 150%;0.18;3.6;Corafix Blue MERS 150%;0.23;4.6;;;;0.66;13.2
+66;Boggi Milano;Reactif;Brown reactif;Servbo;6;Corafix Reactif 60;Corafix Yellow GD-3R;3.1;62.0;Corafix Red ME4B 150%;1.6;32.0;Corafix Blue MERS 150%;2.0;40.0;;;;6.7;134.0
+67;Boggi Milano;Directe;of. Medium orange;Epic;2;Direct;kemantina Brun L-AGL/GGL;0.17;3.4;kemantina Rouge L-BWS/BWS;0.063;1.26;kemantina Bleu LGL300% / BRR;0.003;0.06;;;;0.236;4.72
+68;Boggi Milano;Directe;S. Taupe;Epic;5;Direct;kemantina Brun L-AGL/GGL;0.091;1.82;kemantina Rouge L-BWS/BWS;0.0175;0.35;kemantina Gris LGBN/ CGLL;0.1457;2.914;;;;0.2542;5.084
+69;Boggi Milano;Directe;3. Ice;Epic;3;Direct;kemantina Brun L-AGL/GGL;0.003;0.06;kemantina Gris LGBN/ CGLL;0.009;0.18;;;;;;;0.012;0.24
+70;Boggi Milano;Reactif;Ice reactif;Epic;7;Corafix Reactif 60;Corafix Yellow GD-3R;0.0085;0.17;Corafix Red ME4B 150%;0.00851;0.1702;Corafix Blue MERS 150%;0.00251;0.0502;;;;0.01952;0.3904
+71;Boggi Milano;Reactif;Navy reactif;Epic;2;Corafix Reactif 60;Corafix Yellow GD-3R;0.59;11.8;Corafix Red ME4B 150%;0.5;10.0;Corafix Navy GDB;0.8;16.0;Corafix Black GD-NNX;3.0;60.0;4.89;97.8
+72;Boggi Milano;Directe;03 Navy directe;Epic;3;Direct;kemantina Jaune L-SR/GR;0.42;8.4;kemantina Rouge L-BWS/BWS;0.32;6.4;kemantina Bleu LGL300% / BRR;2.14;42.8;;;;2.88;57.6
+73;Boggi Milano;Directe;Air Blue;Epic;4;Direct;kemantina Jaune L-SR/GR;0.121;2.42;kemantina Rouge L-BWS/BWS;0.05;1.0;kemantina Bleu LGL300% / BRR;0.67;13.4;;;;0.841;16.82
+75;Boggi Milano;Reactif;Beige;Epic;4;Corafix Reactif 60;Corafix Yellow GD-3R;0.094;1.88;Corafix Red ME4B 150%;0.028;0.56;Corafix Blue MERS 150%;0.053;1.06;;;;0.175;3.5
+76;Boggi;Directe;Dark Green;Rebelle;4;Direct;kemantina Jaune L-SR/GR;2.8;56.0;kemantina Rouge L-BWS/BWS;0.08;1.6;kemantina Bleu LGL300% / BRR;0.61;12.2;kemantina Gris LGBN/ CGLL;0.2;4.0;3.69;73.8
+77;Boggi Milano;Reactif;04 Light green;Epic;1;Corafix Reactif 60;Corafix Yellow GD-3R;0.144;2.88;Corafix Red ME4B 150%;0.042;0.84;Corafix Blue MERS 150%;0.18;3.6;;;;0.366;7.32
+78;Boggi Milano;Directe;04 Light green dir;Epic;2;Direct;kemantina Brun L-AGL/GGL;0.048;0.96;kemantina Rouge L-BWS/BWS;0.0058;0.116;kemantina Gris LGBN/ CGLL;0.15;3.0;;;;0.2038;4.076
+79;Boggi;Reactif;05 Light Blue react;Epic;4;Corafix Reactif 60;Corafix Red ME4B 150%;0.003;0.06;Corafix Yellow GD-3R;0.0014;0.028;Corafix Blue MERS 150%;0.034;0.68;;;;0.0384;0.768
+80;Boggi Milano;Directe;05 Light Blue dir;Epic;2;Direct;kemantina Rouge L-BWS/BWS;0.00041;0.0082;kemantina Bleu LGL300% / BRR;0.013;0.26;;;;;;;0.01341;0.2682
+81;Boggi Milano;Directe;6 Burgundy;Epic;3;Direct;kemantina Jaune L-SR/GR;0.32;6.4;kemantina Rouge L-BWS/BWS;3.0;60.0;kemantina Bleu LGL300% / BRR;0.55;11.0;;;;3.87;77.4
+82;Boggi Milano;Directe;4. green;Epic;3;Direct;kemantina Jaune L-SR/GR;0.43;8.6;kemantina Rouge L-BWS/BWS;0.125;2.5;kemantina Bleu LGL300% / BRR;0.62;12.4;;;;1.175;23.5
+83;Boggi Milano;Directe;Taupe;Blooki;4;Direct;kemantina Jaune L-SR/GR;0.096;1.92;kemantina Rouge L-BWS/BWS;0.063;1.26;kemantina Gris LGBN/ CGLL;0.13;2.6;;;;0.289;5.78
+84;Brooks Brothers;Reactif;K827 Tabcela;Monterigo;5;Corafix Reactif 60;Corafix Yellow GD-3R;2.15;43.0;Corafix Red ME4B 150%;0.44;8.8;Corafix Blue MERS 150%;0.49;9.8;;;;3.08;61.6
+85;Brooks Brothers;Reactif;S972 Navy;Monterigo;4;Corafix Reactif 60;Corafix Yellow GD-3R;0.72;14.4;Corafix Red ME4B 150%;0.95;19.0;Corafix Navy GDB;2.28;45.6;;;;3.95;79.0
+86;Brooks Brothers;Reactif;6591 Tour;Monterigo;3;Corafix Reactif 60;Corafix Yellow GD-3R;1.12;22.4;Corafix Red ME4B 150%;0.066;1.32;Corafix Blue MERS 150%;0.09;1.8;;;;1.276;25.52

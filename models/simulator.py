@@ -63,18 +63,27 @@ CMF_D65_10 = {
 
 
 def spectrum_to_lab(spectrum_R: Dict[int, float]) -> Tuple[float, float, float]:
-    """Convert reflectance spectrum to L*a*b* using D65/10°."""
+    """Convert reflectance spectrum to L*a*b* using D65/10°.
+    Normalizes each channel against the D65 white point so that
+    a perfect white reflector gives L=100, a=0, b=0.
+    """
     X, Y, Z = 0.0, 0.0, 0.0
+    Xw, Yw, Zw = 0.0, 0.0, 0.0
     for wl in WAVELENGTHS:
         R = spectrum_R.get(wl, 0.5)
         if wl in CMF_D65_10:
             xbar, ybar, zbar = CMF_D65_10[wl]
-            X += R * xbar * 10  # 10nm interval
+            X += R * xbar * 10
             Y += R * ybar * 10
             Z += R * zbar * 10
-    # Normalize
-    k = 100.0 / max(Y, 0.001) if Y > 0 else 1.0
-    # Use simplified normalization
+            Xw += xbar * 10  # white reference (R=1 everywhere)
+            Yw += ybar * 10
+            Zw += zbar * 10
+    # Normalize each channel so white reflector maps to D65 white point (95.047, 100, 108.883)
+    if Xw > 0 and Yw > 0 and Zw > 0:
+        X = X / Xw * 95.047
+        Y = Y / Yw * 100.0
+        Z = Z / Zw * 108.883
     return xyz_to_lab(X, Y, Z)
 
 

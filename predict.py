@@ -24,7 +24,7 @@ import math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from utils.qtx_parser import parse_qtx, reflectance_to_KS, xyz_to_lab, delta_e_cmc
-from models.engine import RecipePredictor, CorrectionPredictor
+from models.engine_v2 import RecipePredictor, CorrectionPredictor
 
 
 def spectrum_from_reflectance(refl_pct: list, start_wl=360, step=10) -> dict:

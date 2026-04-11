@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 import plotly.express as px
-import os, sys, json, csv, math, random
+import os, sys, json, csv, math, random, tempfile
 from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -83,15 +83,18 @@ def show_color_preview(L, a, b):
                 f'color:{tc};font-weight:500;font-size:14px;">L*={L:.1f}  a*={a:.1f}  b*={b:.1f}</div>',
                 unsafe_allow_html=True)
 
-def show_recipe(recipe, title=""):
+def show_recipe(recipe, title="", fabric_weight_g=10.0):
     if title: st.markdown(f"#### {title}")
     m1, m2, m3 = st.columns(3)
     m1.metric("Colorant set", recipe.get('colorantset', recipe.get('set', ''))[:22])
     m2.metric("Confiance", f"{recipe.get('confidence', 1.0):.0%}")
-    m3.metric("Total", f"{recipe['total_conc']:.4f}%")
+    total_pct = recipe['total_conc']
+    total_g = total_pct / 100 * fabric_weight_g
+    m3.metric("Total o.w.f.", f"{total_pct:.4f}%", help=f"{total_g:.4f} g pour {fabric_weight_g}g de tissu")
     for d in recipe['dyes']:
-        pct = d['concentration'] / max(recipe['total_conc'], 0.001) * 100
+        pct = d['concentration'] / max(total_pct, 0.001) * 100
         color = get_dye_color(d['name'])
+        grams = d['concentration'] / 100 * fabric_weight_g
         extra = ""
         if 'xgb_original' in d:
             chg = d.get('change_pct', 0)
@@ -100,7 +103,8 @@ def show_recipe(recipe, title=""):
         dark = color + "99"
         st.markdown(
             f'<div class="dye-bar" style="background:linear-gradient(90deg,{color} {pct}%,{dark} {pct}%);">'
-            f'{d["name"][:30]} &nbsp;—&nbsp; <strong>{d["concentration"]:.4f}%</strong>{extra}</div>',
+            f'{d["name"][:30]} &nbsp;—&nbsp; <strong>{d["concentration"]:.4f}%</strong>'
+            f' &nbsp;<span style="opacity:0.75;font-size:0.78rem">= {grams:.4f} g</span>{extra}</div>',
             unsafe_allow_html=True)
 
 
@@ -166,7 +170,7 @@ if page == "🎯 Predict Recipe":
         else:
             uploaded = st.file_uploader("Fichier .QTX", type=['qtx', 'QTX'])
             if uploaded:
-                tmp = os.path.join('/tmp', uploaded.name)
+                tmp = os.path.join(tempfile.gettempdir(), uploaded.name)
                 with open(tmp, 'wb') as f: f.write(uploaded.read())
                 standards = parse_qtx(tmp)
                 sel = st.selectbox("Standard", [s['std_name'] for s in standards])
@@ -193,6 +197,18 @@ if page == "🎯 Predict Recipe":
         # DROPDOWN 3: Liquor ratio
         lr = st.slider("Liquor ratio", 5.0, 30.0, 10.0, 0.5)
 
+        # Poids échantillon
+        fabric_weight_g = st.number_input("Poids tissu (g)", min_value=0.1, max_value=10000.0,
+                                          value=10.0, step=0.5,
+                                          help="Poids réel de l'échantillon — les quantités en grammes seront calculées en conséquence")
+
+        # Solution mère
+        conc_sol = st.number_input("Solution mère (g/L)", min_value=0.1, max_value=100.0,
+                                   value=10.0, step=0.1,
+                                   help="Concentration de tes solutions mères préparées")
+        volume_bain = fabric_weight_g * lr
+        st.caption(f"Volume bain total : **{volume_bain:.0f} mL** (= {fabric_weight_g:.1f}g × LR {lr:.0f})")
+
         # DYE SELECTION: checkboxes
         st.markdown("### Sélection des colorants")
         dye_mode = st.radio("Mode", ["Trio standard (recommandé)", "Tous les colorants", "Sélection manuelle"], horizontal=True)
@@ -207,7 +223,7 @@ if page == "🎯 Predict Recipe":
             elif dye_mode == "Tous les colorants":
                 selected_dyes = available
                 st.caption(f"{len(available)} colorants actifs")
-            else:  # Manual
+            else:  # Manual — visual color card grid
                 selected_dyes = []
                 cols = st.columns(2)
                 for i, dye in enumerate(available):
@@ -260,23 +276,29 @@ if page == "🎯 Predict Recipe":
                 st.session_state['ga_recipe'] = ga_recipe
                 st.session_state['input_Lab'] = (L, a, b)
                 st.session_state['use_ga'] = use_ga
+                st.session_state['fabric_weight_g'] = fabric_weight_g
+                st.session_state['conc_sol'] = conc_sol
+                st.session_state['lr'] = lr
+                st.session_state['quality'] = quality
 
     with col_out:
         if 'xgb_recipe' in st.session_state:
             xgb = st.session_state['xgb_recipe']
             ga = st.session_state.get('ga_recipe')
             use_ga = st.session_state.get('use_ga', False)
+            fw = st.session_state.get('fabric_weight_g', 10.0)
 
             if use_ga and ga:
-                tab_xgb, tab_ga = st.tabs(["🧬 GA optimisé (recommandé)", "📊 XGBoost brut"])
+                tab_ga, tab_xgb = st.tabs(["🧬 GA optimisé (recommandé)", "📊 XGBoost brut"])
                 with tab_ga:
-                    show_recipe(ga, "Recette GA-optimisée")
-                    if ga.get('delta_e') is not None:
-                        st.info(f"ΔE simulé : {ga['delta_e']:.2f}")
+                    show_recipe(ga, "Recette GA-optimisée", fabric_weight_g=fw)
+                    # if ga.get('delta_e') is not None:
+                    #     # st.info(f"ΔE simulé : {ga['delta_e']:.2f}")
+                    #     st.info("  {}")
                 with tab_xgb:
                     show_recipe(xgb, "Prédiction XGBoost (avant GA)")
             else:
-                show_recipe(xgb, "Recette prédite")
+                show_recipe(xgb, "Recette prédite", fabric_weight_g=fw)
                 if not use_ga:
                     st.caption("💡 Sélectionner 'Trio standard' avec Corafix Reactif 60 pour activer l'optimisation GA.")
 
@@ -290,6 +312,72 @@ if page == "🎯 Predict Recipe":
                     textinfo='label+percent', hole=0.4)])
                 fig.update_layout(height=280, margin=dict(t=10, b=10), showlegend=False)
                 st.plotly_chart(fig, use_container_width=True)
+
+            # ── FICHE DE TEINTURE ──
+            st.divider()
+            st.markdown("#### 📋 Fiche de teinture")
+
+            pt = st.session_state.get('fabric_weight_g', 10.0)
+            cs_ml = st.session_state.get('conc_sol', 1.0)
+            lr_val = st.session_state.get('lr', 20.0)
+            qual = st.session_state.get('quality', 'CO-Gabardine')
+            lab_vals = st.session_state.get('input_Lab', (0, 0, 0))
+            vol_bain = pt * lr_val
+
+            rows_html = ""
+            total_ml = 0
+            for d in rec['dyes']:
+                poids_g = pt * d['concentration'] / 100
+                ml_sol = poids_g / (cs_ml / 1000)
+                total_ml += ml_sol
+                color = get_dye_color(d['name'])
+                rows_html += (
+                    f'<tr>'
+                    f'<td style="padding:6px 8px;"><span style="display:inline-block;width:10px;height:10px;'
+                    f'border-radius:3px;background:{color};margin-right:6px;"></span>{d["name"]}</td>'
+                    f'<td style="padding:6px 8px;text-align:right;">{d["concentration"]:.4f}%</td>'
+                    f'<td style="padding:6px 8px;text-align:right;font-weight:600;font-size:15px;">{ml_sol:.2f} mL</td>'
+                    f'</tr>')
+
+            eau_complete = max(0, vol_bain - total_ml)
+
+            fiche_html = f'''
+            <div style="background:white;border-radius:12px;padding:20px;color:#333;font-family:'DM Sans',sans-serif;">
+              <div style="text-align:center;font-weight:600;font-size:18px;margin-bottom:2px;">FICHE DE TEINTURE</div>
+              <div style="text-align:center;font-size:12px;color:#888;margin-bottom:14px;">
+                ColorAI — L*={lab_vals[0]:.1f}  a*={lab_vals[1]:.1f}  b*={lab_vals[2]:.1f}
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px 20px;font-size:13px;margin-bottom:14px;padding:10px;background:#f7f7f7;border-radius:8px;">
+                <div><strong>Tissu :</strong> {qual}</div>
+                <div><strong>Poids :</strong> {pt:.1f} g</div>
+                <div><strong>Liquor ratio :</strong> 1:{lr_val:.0f}</div>
+                <div><strong>Volume bain :</strong> {vol_bain:.0f} mL</div>
+                <div><strong>Solution mère :</strong> {cs_ml:.1f} g/L</div>
+                <div><strong>Set :</strong> {rec.get("colorantset","")[:25]}</div>
+              </div>
+              <table style="width:100%;border-collapse:collapse;font-size:13px;">
+                <tr style="background:#f0f0f0;">
+                  <th style="padding:8px;text-align:left;">Colorant</th>
+                  <th style="padding:8px;text-align:right;">% o.w.f.</th>
+                  <th style="padding:8px;text-align:right;">À pipetter</th>
+                </tr>
+                {rows_html}
+                <tr style="border-top:2px solid #ddd;">
+                  <td style="padding:6px 8px;font-weight:600;">Total solutions</td>
+                  <td style="padding:6px 8px;text-align:right;">{rec["total_conc"]:.4f}%</td>
+                  <td style="padding:6px 8px;text-align:right;font-weight:600;font-size:15px;">{total_ml:.2f} mL</td>
+                </tr>
+                <tr style="background:#e8f5e9;">
+                  <td colspan="2" style="padding:6px 8px;font-weight:600;">Eau pour compléter à {vol_bain:.0f} mL</td>
+                  <td style="padding:6px 8px;text-align:right;font-weight:600;font-size:15px;">{eau_complete:.1f} mL</td>
+                </tr>
+              </table>
+              <div style="margin-top:12px;font-size:11px;color:#999;border-top:1px solid #eee;padding-top:8px;">
+                + Auxiliaires (sel, soude, etc.) selon process. Pipetter les solutions mères, compléter avec l'eau, ajouter le tissu.
+              </div>
+            </div>
+            '''
+            st.markdown(fiche_html, unsafe_allow_html=True)
 
 
 # ================================================================
